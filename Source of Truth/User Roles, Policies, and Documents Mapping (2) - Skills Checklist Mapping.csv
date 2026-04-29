@@ -1,0 +1,498 @@
+V1 SCL Ref,V1 SCL Name,V2 Equivalent SCL,
+AL184,Direct Support Professional (DSP),Direct Support Professional (DSP),AL184 break Direct Support Professional (DSP) break Direct Support Professional (DSP)
+ALD01,Anesthesia Technician,Anesthesia Technician,ALD01 break Anesthesia Technician break Anesthesia Technician
+ALD06,Computed Tomography (CT) Technologist,Computed Tomography (CT) Technologist,ALD06 break Computed Tomography (CT) Technologist break Computed Tomography (CT) Technologist
+ALD101,Echocardiography Technologist,Echocardiography Technologist,ALD101 break Echocardiography Technologist break Echocardiography Technologist
+ALD119,PT - Home Health,Physical Therapist - Home Health,ALD119 break PT - Home Health break Physical Therapist - Home Health
+ALD120,Licensed Acupuncturist,Licensed Acupuncturist,ALD120 break Licensed Acupuncturist break Licensed Acupuncturist
+ALD126,Certified Pulmonary Function Technologist,Certified Pulmonary Function Technologist,ALD126 break Certified Pulmonary Function Technologist break Certified Pulmonary Function Technologist
+ALD127,Audiology Technician,Audiology Technician,ALD127 break Audiology Technician break Audiology Technician
+ALD128,Director Of Revenue Cycle Management,None,ALD128 break Director Of Revenue Cycle Management break None
+ALD129,AUTOTRANSFUSIONIST / PERIOPERATIVE BLOOD MANAGEMENT TECHNOLOGIST,Autotransfusionist / Perioperative Blood Management Technologist,ALD129 break AUTOTRANSFUSIONIST / PERIOPERATIVE BLOOD MANAGEMENT TECHNOLOGIST break Autotransfusionist / Perioperative Blood Management Technologist
+ALD132,Exercise Physiologist,Exercise Physiologist,ALD132 break Exercise Physiologist break Exercise Physiologist
+ALD133,Quality And Regulatory Specialist,None,ALD133 break Quality And Regulatory Specialist break None
+ALD134,Corpsman,Corpsman,ALD134 break Corpsman break Corpsman
+ALD135,Military Medic,Military Medic,ALD135 break Military Medic break Military Medic
+ALD136,Formula Technician,Formula Technician,ALD136 break Formula Technician break Formula Technician
+ALD137,Pararescue,Pararescue,ALD137 break Pararescue break Pararescue
+ALD138,LACTATION CONSULTANT,Lactation Consultant,ALD138 break LACTATION CONSULTANT break Lactation Consultant
+ALD139,CLINICAL RESEARCH ASSOCIATE,Clinical Research Associate,ALD139 break CLINICAL RESEARCH ASSOCIATE break Clinical Research Associate
+ALD140,MEDICAL INBOUND CUSTOMER SERVICE REPRESENTATIVE,Customer Service Representative,ALD140 break MEDICAL INBOUND CUSTOMER SERVICE REPRESENTATIVE break Customer Service Representative
+ALD141,Neurophysiology Technologist,Neurophysiology Technologist,ALD141 break Neurophysiology Technologist break Neurophysiology Technologist
+ALD142,Qualified Intellectual Disability Professional,Qualified Intellectual Disability Professional,ALD142 break Qualified Intellectual Disability Professional break Qualified Intellectual Disability Professional
+ALD143,Licensed Marriage and Family Therapist (LMFT),Licensed Marriage and Family Therapist (LMFT),ALD143 break Licensed Marriage and Family Therapist (LMFT) break Licensed Marriage and Family Therapist (LMFT)
+ALD144,Direct Service Associate,Direct Service Associate,ALD144 break Direct Service Associate break Direct Service Associate
+ALD145,Healthcare Receptionist,Healthcare Receptionist,ALD145 break Healthcare Receptionist break Healthcare Receptionist
+ALD147,Medical Assistant - Neurology,Medical Assistant - Neurology,ALD147 break Medical Assistant - Neurology break Medical Assistant - Neurology
+ALD148,Physician Assistant - Emergency Department,Physician Assistant - Emergency Department,ALD148 break Physician Assistant - Emergency Department break Physician Assistant - Emergency Department
+ALD149,Medical Physicist,Medical Physicist,ALD149 break Medical Physicist break Medical Physicist
+ALD150,Radiology Assistant,Radiology Assistant,ALD150 break Radiology Assistant break Radiology Assistant
+ALD152,Instrument Processing Supervisor,Instrument Processing Supervisor,ALD152 break Instrument Processing Supervisor break Instrument Processing Supervisor
+ALD153,Toxicologist,Toxicologist,ALD153 break Toxicologist break Toxicologist
+ALD154,Bone Densitometry Technologist,Bone Densitometry Technologist,ALD154 break Bone Densitometry Technologist break Bone Densitometry Technologist
+ALD155,Electromyography Technician,Electromyography Technician,ALD155 break Electromyography Technician break Electromyography Technician
+ALD156,Registered Cardiovascular Invasive Specialist,Registered Cardiovascular Invasive Specialist (RCIS),ALD156 break Registered Cardiovascular Invasive Specialist break Registered Cardiovascular Invasive Specialist (RCIS)
+ALD157,LPN/LVN ‚Äì Flu Clinic,LPN / LVN - Flu Clinic,ALD157 break LPN/LVN ‚Äì Flu Clinic break LPN / LVN - Flu Clinic
+ALD158,RESPIRATORY THERAPIST - NICU,Respiratory Therapist - Neonatal Intensive Care Unit (NICU),ALD158 break RESPIRATORY THERAPIST - NICU break Respiratory Therapist - Neonatal Intensive Care Unit (NICU)
+ALD159,Radiologic Technologist - Pediatrics,Radiologic Technologist - Pediatrics,ALD159 break Radiologic Technologist - Pediatrics break Radiologic Technologist - Pediatrics
+ALD160,Surgical Technologist - Pediatrics,Surgical Technologist - Pediatrics,ALD160 break Surgical Technologist - Pediatrics break Surgical Technologist - Pediatrics
+ALD161,Medical Laboratory Technician (MLT) - Pediatrics,Medical Laboratory Technician (MLT) - Pediatrics,ALD161 break Medical Laboratory Technician (MLT) - Pediatrics break Medical Laboratory Technician (MLT) - Pediatrics
+ALD162,Ultrasound Technologist-Pediatrics.,Ultrasound Technologist - Pediatrics,ALD162 break Ultrasound Technologist-Pediatrics. break Ultrasound Technologist - Pediatrics
+ALD163,Magnetic Resonance Imaging (MRI) Technologist - Pediatrics,Magnetic Resonance Imaging (MRI) Technologist - Pediatrics,ALD163 break Magnetic Resonance Imaging (MRI) Technologist - Pediatrics break Magnetic Resonance Imaging (MRI) Technologist - Pediatrics
+ALD164,Cardiovascular Operating Room Technologist - Pediatrics,Cardiovascular Operating Room (CVOR) Technologist - Pediatrics,ALD164 break Cardiovascular Operating Room Technologist - Pediatrics break Cardiovascular Operating Room (CVOR) Technologist - Pediatrics
+ALD165,Computed Tomography (CT) Technician - Pediatrics,Computed Tomography (CT) Technologist - Pediatrics,ALD165 break Computed Tomography (CT) Technician - Pediatrics break Computed Tomography (CT) Technologist - Pediatrics
+ALD166,Clinical Tissue Registry Clerk,Computed Tomography (CT) Technologist - Pediatrics,ALD166 break Clinical Tissue Registry Clerk break Computed Tomography (CT) Technologist - Pediatrics
+ALD167,Electroencephalogram (EEG) Technician,Electroencephalogram (EEG) Technician,ALD167 break Electroencephalogram (EEG) Technician break Electroencephalogram (EEG) Technician
+ALD168,MEDICAL ASSISTANT MEDICAL ‚Äì SURGICAL,Medical Assistant Medical - Surgical,ALD168 break MEDICAL ASSISTANT MEDICAL ‚Äì SURGICAL break Medical Assistant Medical - Surgical
+ALD169,Licensed Professional Counselor,Licensed Professional Counselor,ALD169 break Licensed Professional Counselor break Licensed Professional Counselor
+ALD170,Juvenile Custody Services Specialist,Juvenile Custody Services Specialist,ALD170 break Juvenile Custody Services Specialist break Juvenile Custody Services Specialist
+ALD171,Speech Language Pathologist Assistant,Speech Language Pathologist Assistant (SLPA),ALD171 break Speech Language Pathologist Assistant break Speech Language Pathologist Assistant (SLPA)
+ALD172,Speech Language Pathologist Assistant - School-based,Speech Language Pathologist Assistant (SLPA) - School-Based,ALD172 break Speech Language Pathologist Assistant - School-based break Speech Language Pathologist Assistant (SLPA) - School-Based
+ALD173,Blood Collection,Blood Collection,ALD173 break Blood Collection break Blood Collection
+ALD174,SURGICAL TECHNOLOGIST - OPHTHALMOLOGIST,Surgical Technologist - Ophthalmology,ALD174 break SURGICAL TECHNOLOGIST - OPHTHALMOLOGIST break Surgical Technologist - Ophthalmology
+ALD175,Wound Care Technician,Wound Care Technician,ALD175 break Wound Care Technician break Wound Care Technician
+ALD176,Behavioral Health Technician,Behavioral Health Technician,ALD176 break Behavioral Health Technician break Behavioral Health Technician
+ALD177,Respiratory Technician,Respiratory Technician,ALD177 break Respiratory Technician break Respiratory Technician
+ALD178,Interim Nursing Home Administrator,None,ALD178 break Interim Nursing Home Administrator break None
+ALD179,Rehabilitation Technician,Rehabilitation Technician,ALD179 break Rehabilitation Technician break Rehabilitation Technician
+ALD180,Positron Emission Tomography (PET) Scan Technologist,Positron Emission Tomography (PET) Technologist,ALD180 break Positron Emission Tomography (PET) Scan Technologist break Positron Emission Tomography (PET) Technologist
+ALD181,Behavioral Therapist,Behavioral Therapist,ALD181 break Behavioral Therapist break Behavioral Therapist
+ALD182,REGISTERED BEHAVIOR TECHNICIAN (RBT),Registered Behavior Technician (RBT),ALD182 break REGISTERED BEHAVIOR TECHNICIAN (RBT) break Registered Behavior Technician (RBT)
+ALD183,Radiology Assistant - Xray,Radiology Assistant - Xray,ALD183 break Radiology Assistant - Xray break Radiology Assistant - Xray
+ALD184,Cytogenetic Technologist,None,ALD184 break Cytogenetic Technologist break None
+ALD185,Prenatal Sonographer - High-Risk,Prenatal Sonography - High-Risk,ALD185 break Prenatal Sonographer - High-Risk break Prenatal Sonography - High-Risk
+ALD186,Surgical Technologist - Transplant,Surgical Technologist - Transplant,ALD186 break Surgical Technologist - Transplant break Surgical Technologist - Transplant
+ALD187,Pharmacist - Retail,Pharmacist - Retail,ALD187 break Pharmacist - Retail break Pharmacist - Retail
+ALD188,Syngo 3D Post-Processing Technologist,Syngo 3D Post-Processing Technologist,ALD188 break Syngo 3D Post-Processing Technologist break Syngo 3D Post-Processing Technologist
+ALD189,Pharmacy Technician - Chemotherapy,Pharmacy Technician - Chemotherapy,ALD189 break Pharmacy Technician - Chemotherapy break Pharmacy Technician - Chemotherapy
+ALD19,Nuclear Medicine Technologist,Nuclear Medicine Technologist,ALD19 break Nuclear Medicine Technologist break Nuclear Medicine Technologist
+ALD190,Cardiac Technician,Cardiac Technician,ALD190 break Cardiac Technician break Cardiac Technician
+ALD191,Master Social Worker Skills Checklist,Master Social Worker,ALD191 break Master Social Worker Skills Checklist break Master Social Worker
+ALD21,Obstetric Technologist,Obstetric Technologist,ALD21 break Obstetric Technologist break Obstetric Technologist
+ALD30,School Based Physical Therapist (PT),Physical Therapist - School Based,ALD30 break School Based Physical Therapist (PT) break Physical Therapist - School Based
+ALD39,Radiology Technologist,Radiology Technologist,ALD39 break Radiology Technologist break Radiology Technologist
+ALD42,Mammogram Technologist,Mammogram Technologist,ALD42 break Mammogram Technologist break Mammogram Technologist
+ALD43,Medical Technologist - Clinical Laboratory Scientist,Medical Technologist / Clinical Laboratory Scientist,ALD43 break Medical Technologist - Clinical Laboratory Scientist break Medical Technologist / Clinical Laboratory Scientist
+ALD63,Interventional Radiology Technologist,Interventional Radiology Technologist,ALD63 break Interventional Radiology Technologist break Interventional Radiology Technologist
+ALD66,Catheterization Laboratory Technologist,Catheterization Laboratory Technologist,ALD66 break Catheterization Laboratory Technologist break Catheterization Laboratory Technologist
+ALD68.,Electrophysiology Technologist,Electrophysiology Technologist,ALD68. break Electrophysiology Technologist break Electrophysiology Technologist
+ALD79,EPIDEMIOLOGIST,Epidemiologist,ALD79 break EPIDEMIOLOGIST break Epidemiologist
+ALD89,Radiation Oncology Physicist,Radiation Oncology Physicist,ALD89 break Radiation Oncology Physicist break Radiation Oncology Physicist
+ALD95.,Surgical Technologist,Surgical Technologist,ALD95. break Surgical Technologist break Surgical Technologist
+ALD99,Picture Archiving and Communication System Technologist (PACS) Technologist,Picture Archiving and Communication System (PACS) Technologist,ALD99 break Picture Archiving and Communication System Technologist (PACS) Technologist break Picture Archiving and Communication System (PACS) Technologist
+ALDNC01,Early Intervention Specialist,Early Intervention Specialist,ALDNC01 break Early Intervention Specialist break Early Intervention Specialist
+ALDNC02,Special Education Teacher,Special Education Teacher,ALDNC02 break Special Education Teacher break Special Education Teacher
+ALDNC03,Adapted Physical Education Teacher,Adapted Physical Education Teacher,ALDNC03 break Adapted Physical Education Teacher break Adapted Physical Education Teacher
+ALDNC04,Board Certified Behavior Analyst,Board Certified Behavior Analyst,ALDNC04 break Board Certified Behavior Analyst break Board Certified Behavior Analyst
+chk-1,Cardiovascular Operating Room (CVOR) Surgical Technologist,Cardiovascular Operating Room (CVOR) Surgical Technologist,chk-1 break Cardiovascular Operating Room (CVOR) Surgical Technologist break Cardiovascular Operating Room (CVOR) Surgical Technologist
+chk-166,Medical Laboratory Technician (MLT) - Adult,Medical Laboratory Technician (MLT),chk-166 break Medical Laboratory Technician (MLT) - Adult break Medical Laboratory Technician (MLT)
+chk-173,Magnetic Resonance Imaging (MRI) Technologist,Magnetic Resonance Imaging (MRI) Technologist,chk-173 break Magnetic Resonance Imaging (MRI) Technologist break Magnetic Resonance Imaging (MRI) Technologist
+chk-189,Radiation Therapist,Radiation Therapist,chk-189 break Radiation Therapist break Radiation Therapist
+chk-253,Sonographer,Sonographer,chk-253 break Sonographer break Sonographer
+chk-291,RN - COVID - 19 Tester School Based,RN - Covid-19 Tester - School Based,chk-291 break RN - COVID - 19 Tester School Based break RN - Covid-19 Tester - School Based
+chk-7,Prenatal Sonographer,Prenatal Sonography,chk-7 break Prenatal Sonographer break Prenatal Sonography
+CNA - Geriatrics,CNA - Geriatrics,CNA - Geriatrics,CNA - Geriatrics break CNA - Geriatrics break CNA - Geriatrics
+NC25.,Unit Clerk/Coordinator,Unit Clerk/Coordinator,NC25. break Unit Clerk/Coordinator break Unit Clerk/Coordinator
+NC38,Microsoft PowerPoint,Microsoft PowerPoint,NC38 break Microsoft PowerPoint break Microsoft PowerPoint
+NC39,Microsoft Outlook,Microsoft Outlook,NC39 break Microsoft Outlook break Microsoft Outlook
+NC41,Proofreading,Proofreading,NC41 break Proofreading break Proofreading
+NC42,Paraeducator,Paraeducator,NC42 break Paraeducator break Paraeducator
+NC43,School Counselor,School Counselor,NC43 break School Counselor break School Counselor
+NC44,General Education Teacher,General Education Teacher,NC44 break General Education Teacher break General Education Teacher
+NC45,Instructional Aide,None,NC45 break Instructional Aide break None
+NC46,Teacher of Deaf and Hard of Hearing,Teacher of Deaf and Hard of Hearing,NC46 break Teacher of Deaf and Hard of Hearing break Teacher of Deaf and Hard of Hearing
+NC47,Coaches,Coaches,NC47 break Coaches break Coaches
+NC48,Teacher of the Visually Impaired,Teacher of the Visually Impaired,NC48 break Teacher of the Visually Impaired break Teacher of the Visually Impaired
+NC49,American Sign Language Interpreter,American Sign Language Interpreter,NC49 break American Sign Language Interpreter break American Sign Language Interpreter
+NC50,Behavior Intervention Specialist,Behavior Intervention Specialist,NC50 break Behavior Intervention Specialist break Behavior Intervention Specialist
+NC51,Digital & Automation (D&A) 3D Applications Specialist,Digital & Automation (D&A) 3D Applications Specialist,NC51 break Digital & Automation (D&A) 3D Applications Specialist break Digital & Automation (D&A) 3D Applications Specialist
+NC53,FINANCIAL ANALYST,Financial Analyst,NC53 break FINANCIAL ANALYST break Financial Analyst
+NC54,Executive Assistant,Executive Assistant,NC54 break Executive Assistant break Executive Assistant
+NCL2710,new helth checklist2710,None,NCL2710 break new helth checklist2710 break None
+new nurse 1212,new nurse 1212,None,new nurse 1212 break new nurse 1212 break None
+NSG182,FNP - Federal Facilties,FNP - Federal Facilities,NSG182 break FNP - Federal Facilties break FNP - Federal Facilities
+NSG183,RN - Immunization,RN - Immunization,NSG183 break RN - Immunization break RN - Immunization
+NSG184,RN - Operational Supervisor Shift Supervisor,RN - Operational Shift Supervisor,NSG184 break RN - Operational Supervisor Shift Supervisor break RN - Operational Shift Supervisor
+NSG186,RN - Preop and PACU,RN - Preop and PACU,NSG186 break RN - Preop and PACU break RN - Preop and PACU
+NSG187,CNA - Geriatrics,CNA - Geriatrics,NSG187 break CNA - Geriatrics break CNA - Geriatrics
+NSG189,RN - Bone Marrow Transplant,RN - Bone Marrow Transplant,NSG189 break RN - Bone Marrow Transplant break RN - Bone Marrow Transplant
+NSG191,RN- Health Informatics Specialist,RN - Health Informatics,NSG191 break RN- Health Informatics Specialist break RN - Health Informatics
+NSG193,Diagnostic Imaging Nurse,RN - Radiology / Diagnostic Imaging,NSG193 break Diagnostic Imaging Nurse break RN - Radiology / Diagnostic Imaging
+NSG194,LPN/LVN -Rehab,LPN / LVN - Rehab,NSG194 break LPN/LVN -Rehab break LPN / LVN - Rehab
+NSG195,RN - Subacute,RN - Subacute,NSG195 break RN - Subacute break RN - Subacute
+NSG196,RN - Burn ICU,RN - Burn Intensive Care Unit,NSG196 break RN - Burn ICU break RN - Burn Intensive Care Unit
+NSG198,Nurse Practitioner - Mental Health,Nurse Practitioner - Mental Health,NSG198 break Nurse Practitioner - Mental Health break Nurse Practitioner - Mental Health
+NSG199,LABOR AND DELIVERY NURSE (EPIDURAL),RN - Labor and Delivery - Epidural,NSG199 break LABOR AND DELIVERY NURSE (EPIDURAL) break RN - Labor and Delivery - Epidural
+NSG200,NURSERY/MOTHER BABY NURSE (EPIDURAL),RN - Mother-Baby and Nursery,NSG200 break NURSERY/MOTHER BABY NURSE (EPIDURAL) break RN - Mother-Baby and Nursery
+NSG201,APN - Advanced Practice Nurse - Adult,APN - Advanced Practice Nurse - Adult,NSG201 break APN - Advanced Practice Nurse - Adult break APN - Advanced Practice Nurse - Adult
+NSG202,RN - Vascular Access,RN - Vascular Access,NSG202 break RN - Vascular Access break RN - Vascular Access
+NSG203,Pediatric Catheterization Laboratory Nurse,RN - Catheterization Laboratory - Pediatrics,NSG203 break Pediatric Catheterization Laboratory Nurse break RN - Catheterization Laboratory - Pediatrics
+NSG204,RN - DRUG REHABILITATION,RN - Drug Rehabilitation,NSG204 break RN - DRUG REHABILITATION break RN - Drug Rehabilitation
+NSG205,RN - Field / Triage,RN - Field / Triage,NSG205 break RN - Field / Triage break RN - Field / Triage
+NSG207,RN - Psychiatric Emergency Room,RN - Mental Health - Emergency Room,NSG207 break RN - Psychiatric Emergency Room break RN - Mental Health - Emergency Room
+NSG210,RN - Transplant,RN - Transplant,NSG210 break RN - Transplant break RN - Transplant
+NSG212,RN - Flu Clinic,RN - Flu Clinic,NSG212 break RN - Flu Clinic break RN - Flu Clinic
+NSG213,RN - Women‚Äôs Health,RN - Women’s Health,NSG213 break RN - Women‚Äôs Health break RN - Women’s Health
+NSG218,RN - Hospital-Based Nurse Case Manager,RN - Hospital-Based Case Manager,NSG218 break RN - Hospital-Based Nurse Case Manager break RN - Hospital-Based Case Manager
+NSG219,RN - Dermatology,RN - Dermatology,NSG219 break RN - Dermatology break RN - Dermatology
+NSG220,RN - Apheresis,RN - Apheresis,NSG220 break RN - Apheresis break RN - Apheresis
+NSG221,"RN - Labor, Deliver, Recovery, Postpartum (LDRP)","RN - Labor, Delivery, Recovery, Postpartum (LDRP)","NSG221 break RN - Labor, Deliver, Recovery, Postpartum (LDRP) break RN - Labor, Delivery, Recovery, Postpartum (LDRP)"
+NSG222,RN - Diabetes,"RN - Labor, Delivery, Recovery, Postpartum (LDRP)","NSG222 break RN - Diabetes break RN - Labor, Delivery, Recovery, Postpartum (LDRP)"
+NSG223,RN - Pediatric Cardiovascular Intensive Care Unit (CV ICU),RN - Cardiovascular Intensive Care Unit (CVICU) - Pediatrics,NSG223 break RN - Pediatric Cardiovascular Intensive Care Unit (CV ICU) break RN - Cardiovascular Intensive Care Unit (CVICU) - Pediatrics
+NSG224,RN - Vascular Access - Pediatric,RN - Vascular Access - Pediatrics,NSG224 break RN - Vascular Access - Pediatric break RN - Vascular Access - Pediatrics
+NSG225,RN - Pediatric Sedation,RN - Pediatric Sedation,NSG225 break RN - Pediatric Sedation break RN - Pediatric Sedation
+NSG226,RN - Cardiovascular Operating Room (CVOR) - Pediatric,RN - Cardiovascular Operating Room (CVOR) - Pediatrics,NSG226 break RN - Cardiovascular Operating Room (CVOR) - Pediatric break RN - Cardiovascular Operating Room (CVOR) - Pediatrics
+NSG227,RN - Post-anesthesia Care Unit (PACU) - Pediatrics,RN - Post-anesthesia Care Unit (PACU) - Pediatrics,NSG227 break RN - Post-anesthesia Care Unit (PACU) - Pediatrics break RN - Post-anesthesia Care Unit (PACU) - Pediatrics
+NSG229,Assistant Director of Nursing,Assistant Director of Nursing,NSG229 break Assistant Director of Nursing break Assistant Director of Nursing
+NSG230,LPN - Developmental Disabilities,LPN/LVN - Developmental Disabilities,NSG230 break LPN - Developmental Disabilities break LPN/LVN - Developmental Disabilities
+NSG231,CNA - Developmental Disabilities,CNA - Developmental Disabilities,NSG231 break CNA - Developmental Disabilities break CNA - Developmental Disabilities
+NSG232,RN - Clinical Documentation and Improvement,RN - Clinical Documentation and Improvement,NSG232 break RN - Clinical Documentation and Improvement break RN - Clinical Documentation and Improvement
+NSG233,LPN/LVN - Geriatrics,LPN / LVN - Geriatrics,NSG233 break LPN/LVN - Geriatrics break LPN / LVN - Geriatrics
+NSG234,RN - Uniform Assessment System (UAS),RN - Uniform Assessment System (UAS),NSG234 break RN - Uniform Assessment System (UAS) break RN - Uniform Assessment System (UAS)
+NSG235,LPN / LVN - Post Anesthesia Care Unit (PACU),LPN / LVN - Post Anesthesia Care Unit (PACU),NSG235 break LPN / LVN - Post Anesthesia Care Unit (PACU) break LPN / LVN - Post Anesthesia Care Unit (PACU)
+NSG236,LPN / LVN - Case Manager,LPN / LVN - Case Manager,NSG236 break LPN / LVN - Case Manager break LPN / LVN - Case Manager
+NSG237,LPN/LVN - Drug Rehabilitation,LPN / LVN - Drug Rehabilitation,NSG237 break LPN/LVN - Drug Rehabilitation break LPN / LVN - Drug Rehabilitation
+NSG238,CNA - Drug Rehabilitation,CNA - Drug Rehabilitation,NSG238 break CNA - Drug Rehabilitation break CNA - Drug Rehabilitation
+NSG239,LPN / LVN - Intensive Care Unit (ICU),LPN / LVN - Intensive Care Unit (ICU),NSG239 break LPN / LVN - Intensive Care Unit (ICU) break LPN / LVN - Intensive Care Unit (ICU)
+NSG240,LPN / LVN - Labor and Delivery,LPN / LVN - Labor and Delivery,NSG240 break LPN / LVN - Labor and Delivery break LPN / LVN - Labor and Delivery
+NSG241,LPN/LVN - Obstetric and Gynecology,LPN / LVN - Obstetric and Gynecology,NSG241 break LPN/LVN - Obstetric and Gynecology break LPN / LVN - Obstetric and Gynecology
+NSG242,LPN/LVN Stepdown-Intermediate Care-Progressive Care Unit,LPN / LVN - Stepdown / Intermediate Care / Progressive Care Unit (PCU),NSG242 break LPN/LVN Stepdown-Intermediate Care-Progressive Care Unit break LPN / LVN - Stepdown / Intermediate Care / Progressive Care Unit (PCU)
+NSG243,LPN/LVN - Operating Room,LPN / LVN - Operating Room,NSG243 break LPN/LVN - Operating Room break LPN / LVN - Operating Room
+NSG244,RN - Virtual Nurse - Medical Surgical,RN - Virtual Nurse - Medical-Surgical,NSG244 break RN - Virtual Nurse - Medical Surgical break RN - Virtual Nurse - Medical-Surgical
+NSG245,RN - Virtual Nurse - Intensive Care Unit (ICU),RN - Virtual Nurse - Intensive Care Unit (ICU),NSG245 break RN - Virtual Nurse - Intensive Care Unit (ICU) break RN - Virtual Nurse - Intensive Care Unit (ICU)
+NSG246,RN ‚Äì Operating Room (OR) Preoperative - Pediatrics,RN - Operating Room (OR) / Perioperative – Pediatrics,NSG246 break RN ‚Äì Operating Room (OR) Preoperative - Pediatrics break RN - Operating Room (OR) / Perioperative – Pediatrics
+NSG247,Minimum Data Set (MDS) Coordinator,Minimum Data Set (MDS) Coordinator,NSG247 break Minimum Data Set (MDS) Coordinator break Minimum Data Set (MDS) Coordinator
+NSG248,RN - Stress Laboratory Technologist,RN - Stress Laboratory Technologist,NSG248 break RN - Stress Laboratory Technologist break RN - Stress Laboratory Technologist
+NSG249,RN - ENT / Otolaryngology,RN - ENT / Otolaryngology,NSG249 break RN - ENT / Otolaryngology break RN - ENT / Otolaryngology
+NSG250,RN - Radiology,RN - Radiology / Diagnostic Imaging,NSG250 break RN - Radiology break RN - Radiology / Diagnostic Imaging
+NSG251,RN - SEDATION,RN - Sedation,NSG251 break RN - SEDATION break RN - Sedation
+NSG255,RN - Fertility,RN - Fertility,NSG255 break RN - Fertility break RN - Fertility
+NSG257,RN - Pediatric Intensive Care Unit (PICU) - Transport,RN - Pediatric Intensive Care Unit (PICU) - Transport,NSG257 break RN - Pediatric Intensive Care Unit (PICU) - Transport break RN - Pediatric Intensive Care Unit (PICU) - Transport
+NSG258,RN - Access Center Nurse,RN - Access Center,NSG258 break RN - Access Center Nurse break RN - Access Center
+NSG259,RN ‚Äì CLINICAL RISK MANAGEMENT SPECIALIST SKILLS CHECKLIST,RN – Clinical Risk Management Specialist,NSG259 break RN ‚Äì CLINICAL RISK MANAGEMENT SPECIALIST SKILLS CHECKLIST break RN – Clinical Risk Management Specialist
+NSG260,RN- Private Duty Home Care Skills Checklist,RN - Private Duty Home Care,NSG260 break RN- Private Duty Home Care Skills Checklist break RN - Private Duty Home Care
+NSG261,RN - Navigator,RN - Navigator,NSG261 break RN - Navigator break RN - Navigator
+NSG262,Demo,None,NSG262 break Demo break None
+NSG263,RN - Clinical Special Needs Coordinator Skills Checklist,RN - Clinical Special Needs Coordinator,NSG263 break RN - Clinical Special Needs Coordinator Skills Checklist break RN - Clinical Special Needs Coordinator
+NSG264,RN - Medical Unit Skills Checklist,RN - Medical Unit,NSG264 break RN - Medical Unit Skills Checklist break RN - Medical Unit
+NSG265,RN - Employee Health Skills Checklist,RN - Employee Health,NSG265 break RN - Employee Health Skills Checklist break RN - Employee Health
+NSG30,RN - Interventional Radiology,RN - Interventional Radiology,NSG30 break RN - Interventional Radiology break RN - Interventional Radiology
+NSG37,LPN/LVN - Immunization,LPN / LVN - Immunization,NSG37 break LPN/LVN - Immunization break LPN / LVN - Immunization
+NSG39,LPN_LVN - Long Term Acute Care (LTAC),LPN / LVN - Long Term Acute Care (LTAC),NSG39 break LPN_LVN - Long Term Acute Care (LTAC) break LPN / LVN - Long Term Acute Care (LTAC)
+NSG93,RN - Cardiac Catheterization Laboratory,RN - Cardiac Catheterization Laboratory,NSG93 break RN - Cardiac Catheterization Laboratory break RN - Cardiac Catheterization Laboratory
+NSGALD04,Caregiver - Assisted Living,Caregiver - Assisted Living,NSGALD04 break Caregiver - Assisted Living break Caregiver - Assisted Living
+RN - Flu Clinic,NSG212,RN - Flu Clinic,RN - Flu Clinic break NSG212 break RN - Flu Clinic
+Test_Special,Test Do Not Publish,None,Test_Special break Test Do Not Publish break None
+Testc,test checklist,None,Testc break test checklist break None
+ALD02,Behavioral Health Clinician,Behavioral Health Clinician,ALD02 break Behavioral Health Clinician break Behavioral Health Clinician
+chk-222,Chiropractor Technician,None,chk-222 break Chiropractor Technician break None
+ALD73,Chiropractor Assistant,Chiropractor Assistant,ALD73 break Chiropractor Assistant break Chiropractor Assistant
+ALD84,Optometric Technician,Optometric Technician,ALD84 break Optometric Technician break Optometric Technician
+chk-219,Physician Assistant (PA),Physician Assistant (PA),chk-219 break Physician Assistant (PA) break Physician Assistant (PA)
+NC30,Patient Scheduler,Patient Scheduler,NC30 break Patient Scheduler break Patient Scheduler
+chk-217,Diabetes Technician,None,chk-217 break Diabetes Technician break None
+NC06,Contact Tracer,Contact Tracer,NC06 break Contact Tracer break Contact Tracer
+ALD72,Chiropractor,Chiropractor,ALD72 break Chiropractor break Chiropractor
+ALD03,Blood Bank Technology Specialist,Blood Bank Technology Specialist,ALD03 break Blood Bank Technology Specialist break Blood Bank Technology Specialist
+ALD87,Perfusionist,Perfusionist,ALD87 break Perfusionist break Perfusionist
+ALD13,Histotechnologist,Histotechnologist,ALD13 break Histotechnologist break Histotechnologist
+NC29,Patient Greeter,Patient Greeter,NC29 break Patient Greeter break Patient Greeter
+ALD86,Pathologist Assistant,Pathologist Assistant,ALD86 break Pathologist Assistant break Pathologist Assistant
+chk-208,Materials Handler,Material Handler,chk-208 break Materials Handler break Material Handler
+ALD07,Cytotechnician,Cytotechnician,ALD07 break Cytotechnician break Cytotechnician
+ALD41,School Based Occupational Therapy Assistant (OTA),Occupational Therapist Aide - School Based,ALD41 break School Based Occupational Therapy Assistant (OTA) break Occupational Therapist Aide - School Based
+ALD40,School Based Occupational Therapist (OT),Occupational Therapist - School Based,ALD40 break School Based Occupational Therapist (OT) break Occupational Therapist - School Based
+ALD32,School Based Speech Language Therapist,Speech Language Pathologist - School Based,ALD32 break School Based Speech Language Therapist break Speech Language Pathologist - School Based
+NC24,Medical Records Clerk,Medical Records Clerk,NC24 break Medical Records Clerk break Medical Records Clerk
+chk-202,Patient Access Representative,Patient Access Representative,chk-202 break Patient Access Representative break Patient Access Representative
+chk-201,Mental Health Aide (MHA) - Adult,Mental Health Aide (MHA) - Adult,chk-201 break Mental Health Aide (MHA) - Adult break Mental Health Aide (MHA) - Adult
+ALD17,Mental Health Aide (MHA) - Pediatrics,Mental Health Aide (MHA) - Pediatrics,ALD17 break Mental Health Aide (MHA) - Pediatrics break Mental Health Aide (MHA) - Pediatrics
+chk-199,Licensed Mental Health Practitioner,Licensed Mental Health Practitioner,chk-199 break Licensed Mental Health Practitioner break Licensed Mental Health Practitioner
+ALD49,Speech Language Therapist,Speech Language Pathologist,ALD49 break Speech Language Therapist break Speech Language Pathologist
+ALD33,Substance Abuse Counselor,Substance Abuse Counselor,ALD33 break Substance Abuse Counselor break Substance Abuse Counselor
+ALD98,Vascular Technologist,Vascular Technologist,ALD98 break Vascular Technologist break Vascular Technologist
+ALD36,Paramedic,Paramedic,ALD36 break Paramedic break Paramedic
+ALD85,Optometrist,Optometrist,ALD85 break Optometrist break Optometrist
+ALD29,Recreational Therapist,Recreational Therapist,ALD29 break Recreational Therapist break Recreational Therapist
+ALD35,Emergent Medical Technician (EMT),Emergency Medical Technician (EMT),ALD35 break Emergent Medical Technician (EMT) break Emergency Medical Technician (EMT)
+ALD20,Nutritionist,Nutritionist,ALD20 break Nutritionist break Nutritionist
+chk-185,Clinical Microbiologist/Clinical Lab Specialist,Clinical Microbiologist - Clinical Laboratory Specialist,chk-185 break Clinical Microbiologist/Clinical Lab Specialist break Clinical Microbiologist - Clinical Laboratory Specialist
+ALD95,Surgical Technologist,Surgical Technologist,ALD95 break Surgical Technologist break Surgical Technologist
+chk-182,Sterile Processing Technician (SPT),Sterile Processing Technician,chk-182 break Sterile Processing Technician (SPT) break Sterile Processing Technician
+chk-181,Respiratory Therapist - Adult,Respiratory Therapist - Adult / PICU / NICU,chk-181 break Respiratory Therapist - Adult break Respiratory Therapist - Adult / PICU / NICU
+ALD90,Registered Dietitian,Registered Dietitian,ALD90 break Registered Dietitian break Registered Dietitian
+chk-179,Program Therapist,None,chk-179 break Program Therapist break None
+ALD46,Physical Therapist (PT),Physical Therapist (PT),ALD46 break Physical Therapist (PT) break Physical Therapist (PT)
+ALD27,Phlebotomist,Phlebotomist,ALD27 break Phlebotomist break Phlebotomist
+ALD65,Pharmacy Technician,Pharmacy Technician,ALD65 break Pharmacy Technician break Pharmacy Technician
+ALD45,Pharmacist,Pharmacist,ALD45 break Pharmacist break Pharmacist
+ALD64,Mental Health Technician,Mental Health Technician,ALD64 break Mental Health Technician break Mental Health Technician
+ALD15,Medical Assistant,Medical Assistant,ALD15 break Medical Assistant break Medical Assistant
+chk-170,Licensed Clinical Social Worker (LCSW),Licensed Clinical Social Worker,chk-170 break Licensed Clinical Social Worker (LCSW) break Licensed Clinical Social Worker
+ALD04,Central Supply Room (CSR) Technician,Central Supply Room (CSR) Technician,ALD04 break Central Supply Room (CSR) Technician break Central Supply Room (CSR) Technician
+med_167633,Medical Laboratory Technician (MLT),Medical Laboratory Technician (MLT),med_167633 break Medical Laboratory Technician (MLT) break Medical Laboratory Technician (MLT)
+ALD10,Electroencephalogram (EEG) Technologist,Electroencephalogram (EEG) Technologist,ALD10 break Electroencephalogram (EEG) Technologist break Electroencephalogram (EEG) Technologist
+ALD75,Dental Assistant,Dental Assistant,ALD75 break Dental Assistant break Dental Assistant
+chk-97,LTC- SNF Nurse,RN - Long Term Care - Skilled Nursing Facility,chk-97 break LTC- SNF Nurse break RN - Long Term Care - Skilled Nursing Facility
+rn _167437,RN - Intravenous Therapy,RN - Intravenous Therapy,rn _167437 break RN - Intravenous Therapy break RN - Intravenous Therapy
+rn _167436,RN - Hospice,RN - Hospice,rn _167436 break RN - Hospice break RN - Hospice
+cna_167435,CNA - Hospice Care,CNA - Hospice Care,cna_167435 break CNA - Hospice Care break CNA - Hospice Care
+NSG42,LPN/LVN - Medical-Surgical,LPN / LVN - Medical-Surgical,NSG42 break LPN/LVN - Medical-Surgical break LPN / LVN - Medical-Surgical
+NSG84,RN - Long Term Acute Care (LTAC),RN - Long Term Acute Care (LTAC),NSG84 break RN - Long Term Acute Care (LTAC) break RN - Long Term Acute Care (LTAC)
+NSG89,RN - Health Educator,RN - Health Educator,NSG89 break RN - Health Educator break RN - Health Educator
+NSG101,RN - Long Term Care - Skilled Nursing Facility,RN - Long Term Care - Skilled Nursing Facility,NSG101 break RN - Long Term Care - Skilled Nursing Facility break RN - Long Term Care - Skilled Nursing Facility
+chk-89,Director of Nursing (DON) Quality Analyst,Nursing Director Quality Analyst,chk-89 break Director of Nursing (DON) Quality Analyst break Nursing Director Quality Analyst
+NSG53,RN - Medical Intensive Care Unit (MICU),RN - Medical Intensive Care Unit (MICU),NSG53 break RN - Medical Intensive Care Unit (MICU) break RN - Medical Intensive Care Unit (MICU)
+NSG97,RN - Geriatric,RN - Geriatric,NSG97 break RN - Geriatric break RN - Geriatric
+chk-86,Director of Nursing (DON) Long Term Care,Director for Long Term Care,chk-86 break Director of Nursing (DON) Long Term Care break Director for Long Term Care
+NSG18,RN - Coronary Care Unit (CCU),RN - Coronary Care Unit (CCU),NSG18 break RN - Coronary Care Unit (CCU) break RN - Coronary Care Unit (CCU)
+chk-84,Interim Nursing Director,Director,chk-84 break Interim Nursing Director break Director
+chk-83,Interim Director of Perioperative Services,Director,chk-83 break Interim Director of Perioperative Services break Director
+chk-82,Director of Nursing (DON) Inpatient Oncology,Director of Inpatient Oncology,chk-82 break Director of Nursing (DON) Inpatient Oncology break Director of Inpatient Oncology
+NSG113,RN - Telehealth,RN - Telehealth,NSG113 break RN - Telehealth break RN - Telehealth
+NSG125,RN - Stroke Care,RN - Stroke Care,NSG125 break RN - Stroke Care break RN - Stroke Care
+chk-79,RN - First Assistant (RNFA),RN - First Assistant (RNFA),chk-79 break RN - First Assistant (RNFA) break RN - First Assistant (RNFA)
+NSG28,RN - Home Health,RN - Home Health,NSG28 break RN - Home Health break RN - Home Health
+NSG23,RN - Endocrine,RN - Endocrine,NSG23 break RN - Endocrine break RN - Endocrine
+NSG46,LPN/LVN - Public Health,LPN / LVN - Public Health,NSG46 break LPN/LVN - Public Health break LPN / LVN - Public Health
+rn _167416,RN - Intensive Care Unit (SICU) - Surgical,RN - Intensive Care Unit (ICU) - Surgical,rn _167416 break RN - Intensive Care Unit (SICU) - Surgical break RN - Intensive Care Unit (ICU) - Surgical
+NSG95,RN - Critical Access Hospital,RN - Critical Access Hospital,NSG95 break RN - Critical Access Hospital break RN - Critical Access Hospital
+chk-73,RN - Clinical Manager,RN - Clinical Manager,chk-73 break RN - Clinical Manager break RN - Clinical Manager
+chk-72,APN - Advanced Practice Nurse,APN - Advanced Practice Nurse - Adult,chk-72 break APN - Advanced Practice Nurse break APN - Advanced Practice Nurse - Adult
+rn _167411,RN - Neurologic Intensive Care Unit,RN - Neurologic Intensive Care Unit (ICU),rn _167411 break RN - Neurologic Intensive Care Unit break RN - Neurologic Intensive Care Unit (ICU)
+NSG131,RN - COVID-19 Vaccinator,RN - Covid-19 Vaccinator,NSG131 break RN - COVID-19 Vaccinator break RN - Covid-19 Vaccinator
+NSG21,RN - Dialysis,RN - Dialysis,NSG21 break RN - Dialysis break RN - Dialysis
+cna_167407,CNA – School/School Nurse Assistant,CNA - School/School Nurse Assistant,cna_167407 break CNA – School/School Nurse Assistant break CNA - School/School Nurse Assistant
+NSG69,RN - Public Health,RN - Public Health,NSG69 break RN - Public Health break RN - Public Health
+NSG14,CNA - Pediatrics,CNA - Pediatrics,NSG14 break CNA - Pediatrics break CNA - Pediatrics
+NSG114,CNA - Adult/General,CNA - Adult/General,NSG114 break CNA - Adult/General break CNA - Adult/General
+NSG33,LPN/LVN - Adult/General,LPN / LVN - Adult / General,NSG33 break LPN/LVN - Adult/General break LPN / LVN - Adult / General
+lic_167402,Licensed Practical Nurse (LPN) - Correctional,LPN / LVN - Correctional,lic_167402 break Licensed Practical Nurse (LPN) - Correctional break LPN / LVN - Correctional
+cor_167401,Correctional Nurse,RN - Correctional,cor_167401 break Correctional Nurse break RN - Correctional
+lic_167400,Licensed Practical Nurse (LPN) - Hospice Care,LPN / LVN - Hospice Care,lic_167400 break Licensed Practical Nurse (LPN) - Hospice Care break LPN / LVN - Hospice Care
+NSG98,RN - Gynecology,RN - Gynecology,NSG98 break RN - Gynecology break RN - Gynecology
+NSG170,RN - Cardiovascular Operating Room (CVOR),RN - Cardiovascular Operating Room (CVOR),NSG170 break RN - Cardiovascular Operating Room (CVOR) break RN - Cardiovascular Operating Room (CVOR)
+car_167397,Cardiovascular Nurse,RN - Cardiovascular,car_167397 break Cardiovascular Nurse break RN - Cardiovascular
+NSG126,RN - Wound Care,RN - Wound Care,NSG126 break RN - Wound Care break RN - Wound Care
+NSG72,RN - School,RN - School,NSG72 break RN - School break RN - School
+NSG10,CNA - Long Term Care,CNA - Long-Term Care,NSG10 break CNA - Long Term Care break CNA - Long-Term Care
+NSG63,RN - Oncology,RN - Oncology,NSG63 break RN - Oncology break RN - Oncology
+NSG117,RN - Long Term Care,RN - Long Term Care,NSG117 break RN - Long Term Care break RN - Long Term Care
+NSG168,RN - Postpartum,RN - Postpartum,NSG168 break RN - Postpartum break RN - Postpartum
+NSG90,RN - Intensive Care Unit (ICU) - Pediatric,RN - Intensive Care Unit - Pediatrics (PICU),NSG90 break RN - Intensive Care Unit (ICU) - Pediatric break RN - Intensive Care Unit - Pediatrics (PICU)
+NSG68,RN - Pediatric,RN - Pediatrics,NSG68 break RN - Pediatric break RN - Pediatrics
+NSG56,RN - Mother-Baby and Nursery,RN - Mother-Baby and Nursery,NSG56 break RN - Mother-Baby and Nursery break RN - Mother-Baby and Nursery
+NSG01,RN - Acute Rehabilitation,RN - Acute Rehabilitation,NSG01 break RN - Acute Rehabilitation break RN - Acute Rehabilitation
+NSG29,Home Health Aide,Home Health Aide,NSG29 break Home Health Aide break Home Health Aide
+rn _167384,RN - Psychiatric - Adult,RN - Mental Health - Adult,rn _167384 break RN - Psychiatric - Adult break RN - Mental Health - Adult
+NSG122,RN - Post Anesthesia Care Unit (PACU),RN - Post Anesthesia Care Unit (PACU),NSG122 break RN - Post Anesthesia Care Unit (PACU) break RN - Post Anesthesia Care Unit (PACU)
+NSG26,RN - Gastrointestinal (GI),RN - Gastrointestinal (GI),NSG26 break RN - Gastrointestinal (GI) break RN - Gastrointestinal (GI)
+NSG94,RN - Case Manager,RN - Case Manager,NSG94 break RN - Case Manager break RN - Case Manager
+NSG75,RN - Telemetry,RN - Telemetry,NSG75 break RN - Telemetry break RN - Telemetry
+NSG58,RN - Neonatal Intensive Care Unit (NICU),RN - Neonatal Intensive Care Unit (NICU),NSG58 break RN - Neonatal Intensive Care Unit (NICU) break RN - Neonatal Intensive Care Unit (NICU)
+NSG82,RN - Intensive Care Unit (ICU),RN - Intensive Care Unit (ICU),NSG82 break RN - Intensive Care Unit (ICU) break RN - Intensive Care Unit (ICU)
+NSG100,RN - Labor and Delivery,RN - Labor and Delivery,NSG100 break RN - Labor and Delivery break RN - Labor and Delivery
+NSG12,CNA - Medication Aide,CNA - Medication Aide,NSG12 break CNA - Medication Aide break CNA - Medication Aide
+chk-46,Care Giver,Caregiver,chk-46 break Care Giver break Caregiver
+rn _167382,RN - Operating Room (OR)/Perioperative - Adult,RN - Operating Room (OR) / Perioperative - Adult,rn _167382 break RN - Operating Room (OR)/Perioperative - Adult break RN - Operating Room (OR) / Perioperative - Adult
+NSG130,RN - Crisis Care,RN - Crisis Care,NSG130 break RN - Crisis Care break RN - Crisis Care
+NSG67,RN - Pain Management,RN - Pain Management,NSG67 break RN - Pain Management break RN - Pain Management
+chk-333,CNA/PCT/PCA - Dementia Care,CNA - Dementia Care,chk-333 break CNA/PCT/PCA - Dementia Care break CNA - Dementia Care
+chk-332,RN - Dementia Care,RN - Dementia Care,chk-332 break RN - Dementia Care break RN - Dementia Care
+chk-331,LPN/LVN - Dementia Care,LPN / LVN - Dementia Care,chk-331 break LPN/LVN - Dementia Care break LPN / LVN - Dementia Care
+chk-330,Physical Therapist - Home Health,Physical Therapist - Home Health,chk-330 break Physical Therapist - Home Health break Physical Therapist - Home Health
+chk-329,RN - Urgent Care,RN - Urgent Care,chk-329 break RN - Urgent Care break RN - Urgent Care
+ALD68,Electrophysiology Technologist,Electrophysiology Technologist,ALD68 break Electrophysiology Technologist break Electrophysiology Technologist
+chk-327,LPN/LVN - Assisted Living,LPN / LVN - Assisted Living,chk-327 break LPN/LVN - Assisted Living break LPN / LVN - Assisted Living
+chk-326,Dentist,Dentist,chk-326 break Dentist break Dentist
+ALD111,Interim Director of Laboratory,Director of Laboratory,ALD111 break Interim Director of Laboratory break Director of Laboratory
+ALD69,Genomics Technician,Genomics Technician,ALD69 break Genomics Technician break Genomics Technician
+NSG172,Monkeypox Vaccinator,Monkeypox Vaccinator,NSG172 break Monkeypox Vaccinator break Monkeypox Vaccinator
+NSG120,RN - Neurology,RN - Neurology,NSG120 break RN - Neurology break RN - Neurology
+ALD106,School Psychologist,Psychologist - School Based,ALD106 break School Psychologist break Psychologist - School Based
+NSG108,Sitter,Sitter,NSG108 break Sitter break Sitter
+NSG111,RN - Discharge Planning,RN - Discharge Planning,NSG111 break RN - Discharge Planning break RN - Discharge Planning
+chk-317,Respiratory Therapist (RT) - Long Term Acute Care (LTAC),Respiratory Therapist - Long Term Acute Care (LTAC),chk-317 break Respiratory Therapist (RT) - Long Term Acute Care (LTAC) break Respiratory Therapist - Long Term Acute Care (LTAC)
+NC19,Material Handler,Material Handler,NC19 break Material Handler break Material Handler
+NSG140,LPN/LVN - Crisis Care,LPN / LVN - Crisis Care,NSG140 break LPN/LVN - Crisis Care break LPN / LVN - Crisis Care
+NC17,Hand Hygiene Observer,Hand Hygiene Observer,NC17 break Hand Hygiene Observer break Hand Hygiene Observer
+chk-313,Environmental Services Technician (EVS),Environmental Services Technician (EVS)/Housekeeping,chk-313 break Environmental Services Technician (EVS) break Environmental Services Technician (EVS)/Housekeeping
+NSG121,RN - Hematology Oncology - Pediatric,RN - Hematology Oncology - Pediatric,NSG121 break RN - Hematology Oncology - Pediatric break RN - Hematology Oncology - Pediatric
+chk-311,RN - COVID-19 Screening,RN - COVID-19 Screening / Immunization,chk-311 break RN - COVID-19 Screening break RN - COVID-19 Screening / Immunization
+NSG128,RN - Acute Care,RN - Acute Care,NSG128 break RN - Acute Care break RN - Acute Care
+NSG40,LPN/LVN - Long Term Care,LPN / LVN - Long Term Care,NSG40 break LPN/LVN - Long Term Care break LPN / LVN - Long Term Care
+chk-308,LPN/LVN - Acute Care,LPN / LVN - Acute Care,chk-308 break LPN/LVN - Acute Care break LPN / LVN - Acute Care
+ALD53,Emergency Room Technician,Emergency Room Technician,ALD53 break Emergency Room Technician break Emergency Room Technician
+NSG07,CNA - Dementia Care,CNA - Dementia Care,NSG07 break CNA - Dementia Care break CNA - Dementia Care
+NSG85,Certified Residential Medication Aide,Certified Residential Medication Aide,NSG85 break Certified Residential Medication Aide break Certified Residential Medication Aide
+chk-304,RN - Critical Care,None,chk-304 break RN - Critical Care break None
+chk-303,Addiction Medicine,None,chk-303 break Addiction Medicine break None
+chk-302,Clinical Documentation Specialist,Clinical Documentation Specialist,chk-302 break Clinical Documentation Specialist break Clinical Documentation Specialist
+NC13,Enrollment Specialist,Enrollment Specialist,NC13 break Enrollment Specialist break Enrollment Specialist
+chk-299,Certified Athletic Trainer,Certified Athletic Trainer,chk-299 break Certified Athletic Trainer break Certified Athletic Trainer
+NC15,Facility Security Officer,Facility Security Officer,NC15 break Facility Security Officer break Facility Security Officer
+chk-297,Director of Environmental Services/Laundry,Director of Environmental Services (EVS) - Laundry,chk-297 break Director of Environmental Services/Laundry break Director of Environmental Services (EVS) - Laundry
+ALD14,Hyperbaric Oxygen (HBO) Technologist,Hyperbaric Oxygen (HBO) Technologist,ALD14 break Hyperbaric Oxygen (HBO) Technologist break Hyperbaric Oxygen (HBO) Technologist
+chk-295,Phlebotomy Technician,Phlebotomy Technician,chk-295 break Phlebotomy Technician break Phlebotomy Technician
+chk-294,Dental Laboratory Technician,None,chk-294 break Dental Laboratory Technician break None
+ALD103,Licensed Genetic Counselor,Licensed Genetic Counselor,ALD103 break Licensed Genetic Counselor break Licensed Genetic Counselor
+chk-292,Licensed Master Social Worker (LMSW),Licensed Master Social Worker,chk-292 break Licensed Master Social Worker (LMSW) break Licensed Master Social Worker
+NSG76,RN - Utilization Review,RN - Utilization Review,NSG76 break RN - Utilization Review break RN - Utilization Review
+chk-288,Respiratory Therapist - Pediatrics,Respiratory Therapist – Pediatrics,chk-288 break Respiratory Therapist - Pediatrics break Respiratory Therapist – Pediatrics
+ALD83,Ophthalmologist,Ophthalmologist,ALD83 break Ophthalmologist break Ophthalmologist
+NC11,Dining Room Care Manager,Dining Room Care Manager,NC11 break Dining Room Care Manager break Dining Room Care Manager
+chk-285,Youth and Family Support Specialist,Youth and Family Specialist,chk-285 break Youth and Family Support Specialist break Youth and Family Specialist
+chk-284,Patient Care Coordinator,Patient Care Coordinator,chk-284 break Patient Care Coordinator break Patient Care Coordinator
+ALD44,Personal Support Specialist (PSS),Personal Support Specialist (PSS),ALD44 break Personal Support Specialist (PSS) break Personal Support Specialist (PSS)
+ALD88,Psychologist,Psychologist,ALD88 break Psychologist break Psychologist
+ALD18,Music Therapist,Music Therapist,ALD18 break Music Therapist break Music Therapist
+ALD82,Ophthalmic Technician,Ophthalmic Technician,ALD82 break Ophthalmic Technician break Ophthalmic Technician
+ALD91,Research Pharmacist,Research Pharmacist,ALD91 break Research Pharmacist break Research Pharmacist
+NC04,Claims Examiner,Claims Examiner,NC04 break Claims Examiner break Claims Examiner
+ALD34,Dialysis Technician,Dialysis Technician,ALD34 break Dialysis Technician break Dialysis Technician
+chk-276,Medical Coder,Medical Coder (In Patient),chk-276 break Medical Coder break Medical Coder (In Patient)
+ALD48,Registered Art Therapist,Registered Art Therapist,ALD48 break Registered Art Therapist break Registered Art Therapist
+chk-274,Associate Marriage and Family Therapist (LMFT),Associate Marriage and Family Therapist,chk-274 break Associate Marriage and Family Therapist (LMFT) break Associate Marriage and Family Therapist
+NC26,Microsoft Word,Microsoft Word,NC26 break Microsoft Word break Microsoft Word
+NC27,Microsoft Excel,Microsoft Excel,NC27 break Microsoft Excel break Microsoft Excel
+chk-271,Embryologist - IVF Laboratory Personnel,Embryologist-IVF Laboratory Personnel,chk-271 break Embryologist - IVF Laboratory Personnel break Embryologist-IVF Laboratory Personnel
+ALD80,Interim Radiology Director,Director of Radiology,ALD80 break Interim Radiology Director break Director of Radiology
+ALD47,Recreation Therapy Aide,Recreation Therapy Aide,ALD47 break Recreation Therapy Aide break Recreation Therapy Aide
+ALD92,Sleep Technician,Sleep Technician,ALD92 break Sleep Technician break Sleep Technician
+chk-266,Clinical Assistant,Clinical Assistant,chk-266 break Clinical Assistant break Clinical Assistant
+NC16,Food Service Technician,Food Service Technician,NC16 break Food Service Technician break Food Service Technician
+ALD31,School Based Physical Therapy Aide (PTA),Physical Therapy Aide - School Based,ALD31 break School Based Physical Therapy Aide (PTA) break Physical Therapy Aide - School Based
+chk-263,Administrative Assistant,Administrative Assistant,chk-263 break Administrative Assistant break Administrative Assistant
+NC20,Medical Biller,Medical Biller,NC20 break Medical Biller break Medical Biller
+NC23,Medical Collector,Medical Collector,NC23 break Medical Collector break Medical Collector
+NC31,Scribe,Scribe,NC31 break Scribe break Scribe
+NC32,Tumor Registrar,Tumor Registrar,NC32 break Tumor Registrar break Tumor Registrar
+NC09,Customer Service Representative,Customer Service Representative,NC09 break Customer Service Representative break Customer Service Representative
+chk-257,Medical Coder (In Patient),Medical Coder (In Patient),chk-257 break Medical Coder (In Patient) break Medical Coder (In Patient)
+NC22,Medical Coder (Outpatient),Medical Coder (Outpatient),NC22 break Medical Coder (Outpatient) break Medical Coder (Outpatient)
+NC01,Accountant Clerk,Accountant Clerk,NC01 break Accountant Clerk break Accountant Clerk
+chk-254,Field Security Officer,Facility Security Officer,chk-254 break Field Security Officer break Facility Security Officer
+ALD97,Ultrasound Technologist,Ultrasound Technologist,ALD97 break Ultrasound Technologist break Ultrasound Technologist
+ALD112,Unlicensed Social Worker,Unlicensed Social Worker,ALD112 break Unlicensed Social Worker break Unlicensed Social Worker
+ALD61,Health Educator,Health Educator,ALD61 break Health Educator break Health Educator
+ALD26,Patient Transporter,Patient Transporter,ALD26 break Patient Transporter break Patient Transporter
+chk-248,Interim Director of Radiology,Director of Radiology,chk-248 break Interim Director of Radiology break Director of Radiology
+chk-247,Interim Administrator,Interim Administrator,chk-247 break Interim Administrator break Interim Administrator
+ALD11,Endoscopy Technician,Endoscopy Technician,ALD11 break Endoscopy Technician break Endoscopy Technician
+ALD107,Polysomnographer,Polysomnographer,ALD107 break Polysomnographer break Polysomnographer
+chk-244,Mental Health Counselor,Mental Health Counselor,chk-244 break Mental Health Counselor break Mental Health Counselor
+ALD12,Histotechnician,Histotechnician,ALD12 break Histotechnician break Histotechnician
+ALD08,Cytotechnologist,Cytotechnologist,ALD08 break Cytotechnologist break Cytotechnologist
+chk-241,COVID-19 Vaccine Observer,COVID-19 Observer Personnel (Vaccine Observer),chk-241 break COVID-19 Vaccine Observer break COVID-19 Observer Personnel (Vaccine Observer)
+NC10,Data Entry Clerk,Data Entry Clerk,NC10 break Data Entry Clerk break Data Entry Clerk
+chk-239,Biomedical Equipment Technician,Biomedical Equipment Technician,chk-239 break Biomedical Equipment Technician break Biomedical Equipment Technician
+ALD94,Substance Abuse Navigator,Substance Abuse Navigator,ALD94 break Substance Abuse Navigator break Substance Abuse Navigator
+ALD24,Orthopedic Technician,Orthopedic Technician,ALD24 break Orthopedic Technician break Orthopedic Technician
+ALD62,Dietary Aide,Dietary Aide,ALD62 break Dietary Aide break Dietary Aide
+ALD38,Monitor Technician,Monitor Technician,ALD38 break Monitor Technician break Monitor Technician
+ALD09,Electrocardiogram (EKG) Technician,Electrocardiogram (EKG/ECG) Technician,ALD09 break Electrocardiogram (EKG) Technician break Electrocardiogram (EKG/ECG) Technician
+chk-231,Physical Therapy Assistant (PTA),Physical Therapy Assistant,chk-231 break Physical Therapy Assistant (PTA) break Physical Therapy Assistant
+NC08,Covid-19 Parking Lot Attendant,Covid-19 Parking Lot Attendant,NC08 break Covid-19 Parking Lot Attendant break Covid-19 Parking Lot Attendant
+NC18,Human Resource Representative,Human Resource Representative,NC18 break Human Resource Representative break Human Resource Representative
+NC05,Clinical Authorization Representative,Clinical Authorization Representative,NC05 break Clinical Authorization Representative break Clinical Authorization Representative
+NC02,Accounts Payable Specialist,Accounts Payable Specialist,NC02 break Accounts Payable Specialist break Accounts Payable Specialist
+ALD77,Dosimetrist,Dosimetrist,ALD77 break Dosimetrist break Dosimetrist
+ALD76,Dental Hygienist,Dental Hygienist,ALD76 break Dental Hygienist break Dental Hygienist
+ALD71,Audiologist,Audiologist,ALD71 break Audiologist break Audiologist
+chk-223,Psychiatric Technician,Psychiatric Technician,chk-223 break Psychiatric Technician break Psychiatric Technician
+chk-161,Director of Nursing-Behavioral Health,Director for Behavioral Health,chk-161 break Director of Nursing-Behavioral Health break Director for Behavioral Health
+NSG02,RN - Appeals and Grievances Coordinator,RN - Appeals and Grievances Coordinator,NSG02 break RN - Appeals and Grievances Coordinator break RN - Appeals and Grievances Coordinator
+chk-159,RN - Cardiovascular Progressive Care Unit (PCU)(COPY),RN - Cardiovascular Progressive Care Unit (PCU),chk-159 break RN - Cardiovascular Progressive Care Unit (PCU)(COPY) break RN - Cardiovascular Progressive Care Unit (PCU)
+NSG169,LPN/LVN - Telemetry,LPN / LVN - Telemetry,NSG169 break LPN/LVN - Telemetry break LPN / LVN - Telemetry
+chk-157,LPN/LVN - Oncology,LPN / LVN - Oncology,chk-157 break LPN/LVN - Oncology break LPN / LVN - Oncology
+NSG141,LPN/LVN - Emergency Room,LPN / LVN - Emergency Room,NSG141 break LPN/LVN - Emergency Room break LPN / LVN - Emergency Room
+NSG132,CNA - Oncology,CNA - Oncology,NSG132 break CNA - Oncology break CNA - Oncology
+chk-154,PNP - Pediatric Nurse Practitioner,Nurse Practitioner - Pediatrics,chk-154 break PNP - Pediatric Nurse Practitioner break Nurse Practitioner - Pediatrics
+chk-153,RN - Acute Care Practitioner,Nurse Practitioner - Acute Care,chk-153 break RN - Acute Care Practitioner break Nurse Practitioner - Acute Care
+NSG124,RN - Quality Improvement,RN - Quality Improvement,NSG124 break RN - Quality Improvement break RN - Quality Improvement
+NSG25,RN - Forensic,RN - Forensic,NSG25 break RN - Forensic break RN - Forensic
+NSG15,CNA - Psychiatric,CNA - Mental Health,NSG15 break CNA - Psychiatric break CNA - Mental Health
+chk-148,RN - Medical Surgical,RN - Medical - Surgical,chk-148 break RN - Medical Surgical break RN - Medical - Surgical
+chk-147,RN - Rheumatology,RN - Rheumatology,chk-147 break RN - Rheumatology break RN - Rheumatology
+chk-146,RN - Developmental Disability,RN - Developmental Disability,chk-146 break RN - Developmental Disability break RN - Developmental Disability
+chk-145,Interim Director of Intensive Care Unit (ICU) Services,Director,chk-145 break Interim Director of Intensive Care Unit (ICU) Services break Director
+chk-144,RN - Emergency Room (ER),RN - Emergency Room - Adult/General,chk-144 break RN - Emergency Room (ER) break RN - Emergency Room - Adult/General
+chk-143,RN - Operating Room (OR)/Perioperative - Pediatrics,RN - Operating Room (OR) / Perioperative – Pediatrics,chk-143 break RN - Operating Room (OR)/Perioperative - Pediatrics break RN - Operating Room (OR) / Perioperative – Pediatrics
+chk-142,RN - Operating Room (OR) / Preoperative,RN - Operating Room (OR) / Perioperative - Adult,chk-142 break RN - Operating Room (OR) / Preoperative break RN - Operating Room (OR) / Perioperative - Adult
+chk-141,RN - Medical - Surgical - Neurologic,RN - Medical-Surgical - Neurology,chk-141 break RN - Medical - Surgical - Neurologic break RN - Medical-Surgical - Neurology
+chk-140,LPN/LVN - Clinic/Ambulatory,LPN / LVN - Clinic / Ambulatory,chk-140 break LPN/LVN - Clinic/Ambulatory break LPN / LVN - Clinic / Ambulatory
+chk-139,RN - Peripherally Inserted Central Catheters (PICC),RN - Peripherally Inserted Central Catheter (PICC),chk-139 break RN - Peripherally Inserted Central Catheters (PICC) break RN - Peripherally Inserted Central Catheter (PICC)
+chk-138,RN - Certified Midwife,Certified Midwife,chk-138 break RN - Certified Midwife break Certified Midwife
+NSG110,RN - Antepartum,RN - Antepartum,NSG110 break RN - Antepartum break RN - Antepartum
+NSG24,RN - Endoscopy,RN - Endoscopy,NSG24 break RN - Endoscopy break RN - Endoscopy
+NSG03,RN - Camp,RN - Camp,NSG03 break RN - Camp break RN - Camp
+chk-133,RN - Medical Surgical - Telemetry,RN - Medical-Surgical - Telemetry,chk-133 break RN - Medical Surgical - Telemetry break RN - Medical-Surgical - Telemetry
+NSG64,RN - Operating Room (OR) - Circulating,RN - Operating Room (OR) - Circulating,NSG64 break RN - Operating Room (OR) - Circulating break RN - Operating Room (OR) - Circulating
+NSG143,LPN/LVN - Pediatric,LPN / LVN - Pediatrics,NSG143 break LPN/LVN - Pediatric break LPN / LVN - Pediatrics
+chk-130,RN - Stepdown - Intermediate Care - Progressive Care Unit (PCU),RN - Stepdown / Intermediate Care / Progressive Care Unit (PCU),chk-130 break RN - Stepdown - Intermediate Care - Progressive Care Unit (PCU) break RN - Stepdown / Intermediate Care / Progressive Care Unit (PCU)
+NSG17,RN - Clinic,RN - Ambulatory / Clinic,NSG17 break RN - Clinic break RN - Ambulatory / Clinic
+chk-128,RN - Shelter Advocate,None,chk-128 break RN - Shelter Advocate break None
+chk-127,Registered Nurse (RN) Assistant,None,chk-127 break Registered Nurse (RN) Assistant break None
+NSG99,RN - Intermediate Care Unit - Pediatric,RN - Stepdown / Intermediate Care Unit / Transitional Care Unit (TCU) - Pediatrics,NSG99 break RN - Intermediate Care Unit - Pediatric break RN - Stepdown / Intermediate Care Unit / Transitional Care Unit (TCU) - Pediatrics
+NSG47,LPN/LVN - Skilled Nursing Facility,LPN / LVN - Skilled Nursing Facility,NSG47 break LPN/LVN - Skilled Nursing Facility break LPN / LVN - Skilled Nursing Facility
+NSG66,RN - Orthopedic,RN - Orthopedic,NSG66 break RN - Orthopedic break RN - Orthopedic
+NSG16,CNA - Skilled Nursing Facility,CNA - Skilled Nursing Facility,NSG16 break CNA - Skilled Nursing Facility break CNA - Skilled Nursing Facility
+NSG49,PCA/PCT - Emergency Room,PCA / PCT - Emergency Room,NSG49 break PCA/PCT - Emergency Room break PCA / PCT - Emergency Room
+NSG74,RN - Supervisor,RN - Supervisor,NSG74 break RN - Supervisor break RN - Supervisor
+chk-120,CNA - Medical/Surgical,CNA - Medical Surgical,chk-120 break CNA - Medical/Surgical break CNA - Medical Surgical
+NSG50,PCA/PCT - General,PCA / PCT - General,NSG50 break PCA/PCT - General break PCA / PCT - General
+NSG61,RN - Occupational Health,RN - Occupational Health,NSG61 break RN - Occupational Health break RN - Occupational Health
+NSG38,LPN/LVN - IV Therapy,LPN / LVN - IV Therapy,NSG38 break LPN/LVN - IV Therapy break LPN / LVN - IV Therapy
+NSG06,CNA - Acute Care,CNA - Acute Care,NSG06 break CNA - Acute Care break CNA - Acute Care
+NSG144,LPN/LVN - School,LPN / LVN - School,NSG144 break LPN/LVN - School break LPN / LVN - School
+chk-113,Interim Manager - Medical-Surgical,Manager,chk-113 break Interim Manager - Medical-Surgical break Manager
+chk-112,RN - Certified Anesthetist (CRNA),Certified Registered Nurse Anesthetist (CRNA),chk-112 break RN - Certified Anesthetist (CRNA) break Certified Registered Nurse Anesthetist (CRNA)
+chk-111,Interim Director of Emergency Services,Director,chk-111 break Interim Director of Emergency Services break Director
+NSG44,LPN/LVN - Occupational Health,LPN / LVN - Occupational Health,NSG44 break LPN/LVN - Occupational Health break LPN / LVN - Occupational Health
+NSG107,RN - Research,RN - Research,NSG107 break RN - Research break RN - Research
+NSG171,RN - Electrophysiology,RN - Electrophysiology,NSG171 break RN - Electrophysiology break RN - Electrophysiology
+NSG123,RN - Psychiatric - Pediatric,RN - Mental Health - Pediatrics,NSG123 break RN - Psychiatric - Pediatric break RN - Mental Health - Pediatrics
+NSG45,LPN/LVN - Psychiatric,LPN / LVN - Mental Health,NSG45 break LPN/LVN - Psychiatric break LPN / LVN - Mental Health
+pca_167446,PCA/PCT – Clinic,PCA / PCT - Clinic,pca_167446 break PCA/PCT – Clinic break PCA / PCT - Clinic
+NSG51,PCA/PCT - Medical Surgical,PCA / PCT - Medical Surgical,NSG51 break PCA/PCT - Medical Surgical break PCA / PCT - Medical Surgical
+NSG60,RN - Observation Unit,RN - Observation Unit,NSG60 break RN - Observation Unit break RN - Observation Unit
+NSG35,LPN/LVN - Home Health,LPN / LVN - Home Health,NSG35 break LPN/LVN - Home Health break LPN / LVN - Home Health
+NSG96,RN - Emergency Room - Pediatric,RN - Emergency Room - Pediatrics,NSG96 break RN - Emergency Room - Pediatric break RN - Emergency Room - Pediatrics
+NSG08,CNA - Emergency Room,CNA - Emergency Room,NSG08 break CNA - Emergency Room break CNA - Emergency Room
+NSG112,RN - Infection Control,RN - Infection Control,NSG112 break RN - Infection Control break RN - Infection Control
+NSG05,RN - Cardiovascular Intensive Care Unit (CVICU),RN - Cardiovascular Intensive Care Unit (CVICU),NSG05 break RN - Cardiovascular Intensive Care Unit (CVICU) break RN - Cardiovascular Intensive Care Unit (CVICU)
+chk-34,Printer Services Associate,None,chk-34 break Printer Services Associate break None
+chk-33,Nursing Station Tehcnician,Nursing Station Technician,chk-33 break Nursing Station Tehcnician break Nursing Station Technician
+NSG160,Blood Administration,Blood Administration,NSG160 break Blood Administration break Blood Administration
+NSG151,RN - Urology,RN - Urology,NSG151 break RN - Urology break RN - Urology
+rn _167367,RN -Operating Room - Scrub,RN - Operating Room (OR) - Scrub,rn _167367 break RN -Operating Room - Scrub break RN - Operating Room (OR) - Scrub
+NSG165,RN - Assisted Living,RN - Assisted Living,NSG165 break RN - Assisted Living break RN - Assisted Living
+chk-28,RN -Pediatric Oncology,RN - Hematology Oncology - Pediatric,chk-28 break RN -Pediatric Oncology break RN - Hematology Oncology - Pediatric
+NSG137,RN - Triage,RN - Triage,NSG137 break RN - Triage break RN - Triage
+NSG59,RN - Neuro Progressive Care Unit (PCU),RN - Stepdown / Intermediate Care Unit / Progressive Care Unit (PCU) - Neurology,NSG59 break RN - Neuro Progressive Care Unit (PCU) break RN - Stepdown / Intermediate Care Unit / Progressive Care Unit (PCU) - Neurology
+rn _165545,RN - Medical-Surgical Oncology,RN - Medical-Surgical - Oncology,rn _165545 break RN - Medical-Surgical Oncology break RN - Medical-Surgical - Oncology
+NSG81,RN - Intensive Care Unit (ICU) - Trauma,RN - Intensive Care Unit (ICU) - Trauma,NSG81 break RN - Intensive Care Unit (ICU) - Trauma break RN - Intensive Care Unit (ICU) - Trauma
+NSG138,RN - Flight,RN - Flight,NSG138 break RN - Flight break RN - Flight
+NSG159,RN - Concierge,RN - Concierge,NSG159 break RN - Concierge break RN - Concierge
+NSG150,RN - Cardiovascular Progressive Care Unit (PCU),RN - Cardiovascular Progressive Care Unit (PCU),NSG150 break RN - Cardiovascular Progressive Care Unit (PCU) break RN - Cardiovascular Progressive Care Unit (PCU)
+lpn_165539,LPN_LVN - Wound Care,LPN / LVN - Wound Care,lpn_165539 break LPN_LVN - Wound Care break LPN / LVN - Wound Care
+NSG41,LPN_LVN - Medical Oncology,LPN / LVN - Medical Oncology,NSG41 break LPN_LVN - Medical Oncology break LPN / LVN - Medical Oncology
+NSG34,LPN_LVN - Dialysis,LPN / LVN - Dialysis,NSG34 break LPN_LVN - Dialysis break LPN / LVN - Dialysis
+NSG155,CNA - Rehab,CNA - Rehab,NSG155 break CNA - Rehab break CNA - Rehab
+NSG154,CNA - Progressive Care Unit (PCU),CNA - Progressive Care Unit (PCU),NSG154 break CNA - Progressive Care Unit (PCU) break CNA - Progressive Care Unit (PCU)
+NSG152,CNA - Long Term Acute Care (LTAC),CNA - Long Term Acute Care (LTAC),NSG152 break CNA - Long Term Acute Care (LTAC) break CNA - Long Term Acute Care (LTAC)
+NSG157,CNA - Correctional,CNA - Correctional,NSG157 break CNA - Correctional break CNA - Correctional
+chk-12,Labor and Delivery Surgical Technologist,Surgical Technologist - Labor and Delivery,chk-12 break Labor and Delivery Surgical Technologist break Surgical Technologist - Labor and Delivery
+ALD96,Telehealth Technician,Telehealth Technician,ALD96 break Telehealth Technician break Telehealth Technician
+ALD51,Surgical First Assistant,Surgical First Assistant,ALD51 break Surgical First Assistant break Surgical First Assistant
+ALD93,CLINICAL RESEARCH COORDINATOR,Clinical Research Coordinator,ALD93 break CLINICAL RESEARCH COORDINATOR break Clinical Research Coordinator
+rt _162972,RT - Long Term Acute Care (LTAC),Respiratory Therapist - Long Term Acute Care (LTAC),rt _162972 break RT - Long Term Acute Care (LTAC) break Respiratory Therapist - Long Term Acute Care (LTAC)
+MT,Massage Therapist,Certified Massage Therapist,MT break Massage Therapist break Certified Massage Therapist
+Dermatology,Dermatology,RN - Dermatology,Dermatology break Dermatology break RN - Dermatology
+ALD74,Clinical Trial Navigator,Clinical Trial Navigator,ALD74 break Clinical Trial Navigator break Clinical Trial Navigator
+ALD37,Certified Surgical Technologist First Assist,Certified Surgical Technologist First Assistant,ALD37 break Certified Surgical Technologist First Assist break Certified Surgical Technologist First Assistant
+ALD50,Cardiovascular Operating Room (CVOR) Technician,Cardiovascular Operating Room (CVOR) Technologist,ALD50 break Cardiovascular Operating Room (CVOR) Technician break Cardiovascular Operating Room (CVOR) Technologist
+occ_10756,Occupational Therapist,Occupational Therapist,
+,,,
+res_108837,Respiratory Therapist,Respiratory Therapist - Adult,
+phy_65691,Physical Therapist,Physical Therapist (PT),

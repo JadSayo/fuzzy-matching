@@ -1,0 +1,696 @@
+V1 CourseRef,V1 Course Title,V2 Equivalent Exam,V2 Equivalent Module
+HIPAA Privacy,HIPAA Privacy,N/A,HIPAA/Data Privacy Act
+HIPAA Basics,HIPAA Basics,N/A,HIPAA/Data Privacy Act
+HIPAA Security,HIPAA Security,N/A,HIPAA/Data Privacy Act
+HIPAA for BAs,HIPAA for Business Associates,N/A,None
+IS01,Introduction to Information Security,N/A,None
+IS02,Defend Yourself Against Viruses,N/A,None
+IS03,Good Password Practice,N/A,None
+IS04,Physical Security,N/A,None
+IS05,Secure Use of Email,N/A,None
+IS06,Information Security and Mobile Devices,N/A,None
+IS07,Safe Surfing,N/A,None
+IS08,Avoiding Identity Theft,N/A,None
+IS09,Fight Phishing,N/A,None
+IS10,Social Engineering,N/A,None
+IS11,Fax Security,N/A,None
+IS12,Dealing with Spyware,N/A,None
+IS13,Using Social Networks Safely,N/A,None
+IS14,Understanding Copyright,N/A,None
+IS15,Information Retention and Destruction,N/A,None
+IS16,Secure Handling of Credit Card Data,N/A,None
+IS17,Avoiding Identity Theft - Red Flag Program,N/A,None
+IS18.1,Securing Your Computer - Part 1,N/A,None
+IS18.2,Securing Your Computer - Part 2,N/A,None
+IS19,Dealing with Documents,N/A,None
+IS20,When You are Out of the Office,N/A,None
+OSHA01,Hazard Communication,N/A,Hazardous Chemicals
+OSHA04,Exit Route,N/A,OSHA for Healthcare Personnel
+OSHA05,Electrical,N/A,Fire and Electrical Safety Standards
+OSHA06,Emergency Action Plan,N/A,OSHA for Healthcare Personnel
+OSHA07,Fire Safety,N/A,Fire and Electrical Safety Standards
+OSHA08,Hand Hygiene,N/A,Hand Hygiene
+OSHA11,Ergonomic Hazards,N/A,Proper Body Mechanics
+OSHA16,Emergency Response Hazard,N/A,OSHA for Healthcare Personnel
+OSHA17,Chemical Hazards,N/A,Hazardous Chemicals
+OSHA18,"Abuse, Neglect and Exploitation",N/A,"Fraud, Waste and Abuse"
+OSHA21,Customer Services,N/A,None
+OSHA22,Asbestos Hazard Awareness,N/A,None
+OSHA23,Cardiopulmonary Resuscitation,N/A,None
+OSHA27,AIDS in the Workplace,N/A,For uploading
+TJC01,Abuse Neglect & Exploitation,N/A,"Fraud, Waste and Abuse"
+TJC02,AIDS in the Workplace,N/A,For uploading
+TJC03,Back Care Ergonomics,N/A,Proper Body Mechanics
+TJC04,Electrical Safety,N/A,Fire and Electrical Safety Standards
+TJC05,Fire Safety : Patient Evacuation,N/A,Fire and Electrical Safety Standards
+TJC06,Hazard Communication,N/A,Hazardous Chemicals
+TJC07,Latex Allergy,N/A,Latex Allergy
+TJC08,Lifting and Transferring Patients,N/A,Safe Resident Handling and Mobility
+TJC09,Patient Rights,N/A,Patient's Rights
+TJC10,Personal Protective Equipment,N/A,Infection Control and Prevention
+TJC11,Workplace Violence,N/A,Harassment at Workplace - Workplace Violence
+TJC12,Sexual Harassment Prevention,N/A,1-Hour Sexual Harassment Prevention Training - General
+TJC13,TB Protection for Healthcare Employees,N/A,Infection Control and Prevention
+TJC14,Bloodborne Pathogens,N/A,Bloodborne Pathogens
+SHP02,Sexual Harassment Prevention (New York),N/A,1-Hour Sexual Harassment Prevention Training - New York
+SHP03,Sexual Harassment Prevention (Spanish),N/A,1-Hour Sexual Harassment Prevention Training - General
+SHP04,Sexual Harassment Prevention (California - 2 hours),N/A,2-Hour Sexual Harassment Prevention Training - California
+CS-01,The Clery Act,N/A,None
+CS-02,Campus Security Authority,N/A,None
+CS-03_1,Title IX - Employees,N/A,None
+CS-03_2,Title IX - Students,N/A,None
+CS-05,Alcohol Risk Reduction,N/A,None
+CS-07,Sexual Harassment Prevention,N/A,1-Hour Sexual Harassment Prevention Training - General
+TJC15,Preventing Hepatitis B in the Workplace,N/A,Infection Control and Prevention
+TJC16,Laboratory Safety,N/A,OSHA for Healthcare Personnel
+OSHA02,Bloodborne Pathogens,N/A,Bloodborne Pathogens
+OSHA03,Radiation Safety,N/A,OSHA for Healthcare Personnel
+OSHA09,Medical and First Aid,N/A,None
+OSHA10,Personal Protective Equipment,N/A,Infection Control and Prevention
+OSHA12,Workplace Violence,N/A,Harassment at Workplace - Workplace Violence
+OSHA13,"Slips, Trips, and Falls",N/A,Patient Fall Prevention
+OSHA14,Influenza Prevention,N/A,Infection Control and Prevention
+OSHA15,Tuberculosis,N/A,Tuberculosis
+OSHA19,Anti Sexual Harassment,N/A,1-Hour Sexual Harassment Prevention Training - General
+OSHA20,Walking/working surfaces,N/A,OSHA for Healthcare Personnel
+OSHA24,Preventing Hepatitis B in the Workplace,N/A,Infection Control and Prevention
+OSHA25,Laboratory Safety,N/A,OSHA for Healthcare Personnel
+OSHA26,Patient Rights,N/A,Patient's Rights
+OSHA28,Lifting and Transferring Patients,N/A,Safe Resident Handling and Mobility
+OSHA29,Latex Allergy,N/A,Latex Allergy
+OSHA30,Respiratory Protection,N/A,Respiratory Protection
+OSHA31,Safety Audits,N/A,OSHA for Healthcare Personnel
+OSHA32,Sharps Injury Prevention,N/A,OSHA for Healthcare Personnel
+MOD11,1-Hour Sexual Harassment Prevention Training,N/A,1-Hour Sexual Harassment Prevention Training - General
+MOD13,Defensive Driving,N/A,Defensive Driving Module
+MOD14,8-Hour National Institutes of Health Stroke Care,N/A,8-Hour National Institutes of Health Stroke Care
+MOD16,3-Hour National Institutes of Health Stroke Scale (NIHSS) Training,N/A,3-Hour National Institute of Health Stroke Scale (NIHSS): Stroke Care Training
+MOD18,California Behavioral Training,N/A,California Behavioral Training
+MOD25,4-Hour Dementia Care Training,N/A,4-Hour Dementia Care Training
+ALD125,Mental Health Counselor,Mental Health Counselor ,N/A
+ALD126,Certified Pulmonary Function Technologist,Certified Pulmonary Function Technologist,N/A
+ALD127,Audiology Technician,Audiology Technician,N/A
+ALD22,Occupational Therapist,Occupational Therapist,N/A
+ALD40,School Based Occupational Therapist (OT),Occupational Therapist (OT) - School Based,N/A
+MOD46,2-Hour Chicago-Illinois Sexual Harassment Training with Bystander Intervention,N/A,2-Hour Sexual Harassment Prevention Training - Illinois
+www,www,None,None
+NSG189,RN - Bone Marrow Transplant,RN - Bone Marrow Transplant,N/A
+NSG190,RN - Burn ICU,RN - Burn Intensive Care Unit,N/A
+NSG178,Pediatric Nurse Practitioner,Nurse Practitioner - Pediatrics,N/A
+NSG180,LPN/LVN - Assisted Living,LPN / LVN - Assisted Living,N/A
+NSG36,LPN_LVN - Hospice Care,LPN / LVN - Hospice Care,N/A
+NSG31,LPN/LVN - Acute Care,LPN / LVN - Acute Care,N/A
+Test scorm,Test scorm,None,None
+NSG191,RN - Health Informatics,RN - Health Informatics,N/A
+NSG193,Diagnostic Imaging Nurse_Radiology Nurse,RN - Radiology / Diagnostic Imaging,N/A
+NC36,Healthcare Receptionist,Healthcare Receptionist,N/A
+ALD13,Histotechnologist,Histotechnologist,N/A
+ALD128,Sonographer,Sonographer,N/A
+NSG182,FNP - Federal Facilities,FNP - Federal Facilities,N/A
+NSG181,APN - Federal Faciltites,APN - Federal Facilities,N/A
+NSG184,RN - Operational_Shift Supervisor,RN - Operational Shift Supervisor,N/A
+NSG185,FNP - General,FNP - General,N/A
+MOD33,Child Abuse - California,N/A,Child Abuse - California
+MOD34,12HR Bundle - Prevention Medical Errors (1HR),N/A,Prevention of Medical Errors
+MOD35,Respiratory Protection,N/A,Respiratory Protection
+MOD36,12HR Bundle - Elderly Abuse,N/A,Elderly Abuse
+ALD129,Organ and Tissue Donation,Organ and Tissue Donation,N/A
+NSG194,LPN/LVN Rehab,LPN / LVN - Rehab,N/A
+NSG195,RN - Subacute,RN - Subacute,N/A
+NSG192,ECMO Exam,Extracorporeal Membrane Oxygenation (ECMO),N/A
+ALD63,Interventional Radiology Technologist,Interventional Radiology Technologist,N/A
+ALD131,Exercise Physiologist,Exercise Physiologist,N/A
+ALD132,Exercise Physiologist,Exercise Physiologist,N/A
+test12,test12,None,None
+CNE08,Infection Control and Prevention,N/A,Infection Control and Prevention
+NC37,Implicit Bias Training,N/A,Implicit Bias Training
+TJC18,Safe Resident Handling and Mobility,N/A,Safe Resident Handling and Mobility
+TJC19,Medication Administration,N/A,Medication Administration
+NSG198,Nurse Practitioner - Mental Health,Nurse Practitioner - Mental Health,N/A
+NSG196,Basic EKG With Lethal rhythms,Basic EKG with Lethal Rhythms,N/A
+NSG199,APN - Advanced Practice Nurse - Adult,APN - Advanced Practice Nurse - Adult,N/A
+NSG202,RN - Vascular Access,RN - Vascular Access,N/A
+ALD134,Corpsman,Corpsman,N/A
+ALD135,Military Medic,Military Medic,N/A
+ALD136,Formula Technician,Formula Technician,N/A
+ALD137,Pararescue,Pararescue,N/A
+ALD139,Homecare Based Respiratory Therapist,Respiratory Therapist - Homecare-based,N/A
+NSG203,Pediatric Catheterization Laboratory Nurse,RN - Catheterization Laboratory - Pediatrics,N/A
+NSG204,RN - Drug rehabilitation,RN - Drug Rehabilitation,N/A
+NSG205,RN - FIELD / TRIAGE,RN - Field / Triage,N/A
+ALD95,Surgical Technologist,Surgical Technologist,N/A
+ALD138,LACTATION CONSULTANT,Lactation Consultant,N/A
+ALD141,Neurophysiology Technologist,Neurophysiology Technologist,N/A
+ALD130,Autotransfusionist-Perioperative Blood Management Technologist,Autotransfusionist/Perioperative Blood Management Technologist,N/A
+MOD65,1-Hour Post Hospitalization Education for Myocardial Infarction Patients,N/A,1-Hour Post Hospitalization Education for Myocardial Infarction patients
+NSG126,RN - Wound Care,RN - Wound Care,N/A
+NSG153,LPN/LVN - Wound Care,LPN / LVN - Wound Care,N/A
+NSG206,Wound Care Management,N/A,Wound Care Management
+ALD142,Qualified Intellectual Disability Professional,Qualified Intellectual Disability Professional,N/A
+ALD143,Licensed Marriage and Family Therapist (LMFT),Licensed Marriage and Family Therapist (LMFT),N/A
+ALD97,Ultrasound Technologist,Ultrasound Technologist,N/A
+NSG207,RN - Psychiatric Emergency Room,RN - Mental Health - Emergency Room,N/A
+ALD06,Computed Tomography (CT) Technologist,Computed Tomography (CT) Technologist,N/A
+TJC17,Documentation And Risk Management,N/A,Documentation and Risk Management
+MOD01,Do Not Use Abbreviations,N/A,Do Not Use Abbreviations
+MOD44,Workplace Violence - Interpersonal Communication,N/A,Workplace Violence - Interpersonal Communication
+CNE12,Patient's Rights,N/A,Patient's Rights
+CNE02,AGE SPECIFIC TRAINING,N/A,Age Specific
+MOD20,Heat Illness Prevention,N/A,Heat Illness Prevention
+ALD140,Direct Service Associate,Direct Service Associate,N/A
+NSG38,LPN/LVN - IV Therapy,LPN / LVN - IV Therapy,N/A
+NSG209,Covid-19 Training,N/A,COVID-19 Training
+test23,test23,None,None
+test24,test24,None,None
+ALD146,Clinical Research Associate,Clinical Research Associate,N/A
+ALD105,Magnetic Resonance Imaging (MRI) Technologist,Magnetic Resonance Imaging (MRI) Technologist,N/A
+ALD147,Medical Assistant - Neurology,Medical Assistant - Neurology,N/A
+ALD148,Physician Assistant - Emergency Department,Physician Assistant - Emergency Department,N/A
+NSG210,RN - Transplant,RN - Transplant,N/A
+ALD149,Medical Physicist,Medical Physicist,N/A
+NSG211,Cardiac Rhythm Strip Identification,ECG / EKG Rhythm Strip Interpretation Only,N/A
+MOD67,NY HIV Confidentiality Module,N/A,NY HIV Confidentiality
+MOD68,Nursing Communications for Patients and Family Module,N/A,Nursing Communications for Patients and Family
+ALD150,Radiology Assistant,Radiology Assistant,N/A
+ALD01,Anesthesia Technician,Anesthesia Technician,N/A
+ALD152,Instrument Processing Supervisor,Instrument Processing Supervisor,N/A
+NSG213,RN - Women‚Äôs Health,RN - Women's Health,N/A
+ALD151,Safe Sleep for infants and Children,N/A,Safe Sleep for Infants and Children
+NSG214,Hospice Care Training,N/A,Hospice Care Training
+NSG88,RN - Emergency Room Medication - Pediatric,RN - Emergency Room Medication - Pediatrics,N/A
+ALD153,Toxicologist,Toxicologist,N/A
+NSG215,Sexual Harassment Prevention Training - Maine,N/A,1-Hour Sexual Harassment Prevention Training - Maine
+NSG216,Sexual Harassment Prevention Training Delaware,N/A,1-Hour Sexual Harassment Prevention Training - Delaware
+ALD154,Bone Densitometry Technologist,Bone Densitometry Technologist,N/A
+ALD155,Electromyography Technician,Electromyography Technician,N/A
+ALD66,Catheterization Laboratory Technologist,Catheterization Laboratory Technologist,N/A
+NSG28,RN - Home Health,RN - Home Health,N/A
+MOD37,12HR Dementia Bundle - Alzheimer's Dse P1,N/A,12-Hour Dementia Care Bundle Training
+MOD38,12HR Dementia Bundle- Confusion about Delirium,N/A,12-Hour Dementia Care Bundle Training
+mod39,12 HR Dementia Bundle - Infection Control For Healthcare Professionals,N/A,Infection Control and Prevention
+MOD40,12HR Dementia Bundle - Calming the Cognitively Impaired,N/A,12-Hour Dementia Care Bundle Training
+MOD41,Permit - Required Confined Spaces and Engineering Work Areas (Catwalks) Training,N/A,Permit - Required Confined Spaces and Engineering Work Areas (Catwalks) Training
+MOD42,12HR Dementia Bundle -Domestic Violence Awareness for Healthcare Professionals,N/A,Intimate Partner Abuse/Domestic Violence
+MOD43,12HR - Fall Prevention for Older Adults,N/A,Patient Fall Prevention
+ALD23,Occupational Therapy Assistant,Occupational Therapist Assistant,N/A
+MOD27,Diabetes Mellitus,N/A,Diabetes Mellitus
+NSG218,RN - Hospital-Based Nurse Case Manager,RN - Hospital-Based Case Manager,N/A
+NSG220,RN - Apheresis,RN - Apheresis,N/A
+NSG219,RN - Dermatology,RN - Dermatology,N/A
+CNE33,HIPAA/Data Privacy Act - Spanish Version,N/A,HIPAA Data Privacy Act - Spanish Version
+NC38,Microsoft PowerPoint,Microsoft PowerPoint,N/A
+NC39,Microsoft Outlook,Microsoft Outlook,N/A
+ALD101,Echocardiography Technologist,Echocardiography Technologist,N/A
+ALD158,RESPIRATORY THERAPIST - NICU,Respiratory Therapist - Neonatal Intensive Care Unit (NICU),N/A
+NSG57,RN - Neonatal Intensive Care Unit (NICU) Medication,RN - Neonatal Intensive Care Unit (NICU) Medication,N/A
+MOD29,EHS 2022 Regulated Medical Waste Awareness,N/A,EHS 2022 Regulated Medical Waste Awareness
+NSG222,RN - Diabetes,RN - Diabetes,N/A
+mod21,Ishihara Compliant Color Vision Exam (17 Plates),Ishihara Compliant Color Vision Exam (17 Plates),N/A
+MOD30,EHS 2022 Pharmaceutical - Hazardous Waste General Awareness,N/A,EHS 2022 Pharmaceutical - Hazardous Waste General Awareness
+MOD31,EHS 2022 DOT for Hazardous Material,N/A,EHS 2022 DOT for Hazardous Material
+NSG224,RN - Vascular Access - Pediatric,RN - Vascular Access - Pediatrics,N/A
+NSG225,RN - Pediatric Sedation,RN - Pediatric Sedation,N/A
+NC40,Bystander Intervention Training,N/A,Bystander Intervention Training
+NSG226,RN - Cardiovascular Operating Room (CVOR) - Pediatric,RN - Cardiovascular Operating Room (CVOR) - Pediatrics,N/A
+ALD159,Radiologic Technologist - Pediatrics,Radiologic Technologist - Pediatrics,N/A
+ALD160,Surgical Technologist - Pediatrics,Surgical Technologist - Pediatrics,N/A
+ALD161,Medical Laboratory Technician (MLT) - Pediatrics,Medical Laboratory Technician (MLT) - Pediatrics,N/A
+SHP01,Sexual Harassment Prevention (General),N/A,1-Hour Sexual Harassment Prevention Training - General
+NSG227,RN - Post-anesthesia Care Unit (PACU) - Pediatrics,RN - Post-anesthesia Care Unit (PACU) - Pediatrics,N/A
+NSG228,CNA - Geriatrics,CNA - Geriatrics,N/A
+ALD110,Embryologist-IVF Laboratory Personnel,Embryologist-IVF Laboratory Personnel,N/A
+NSG217,Sexual Harassment Prevention Training-Connecticut,N/A,1-Hour Sexual Harassment Prevention Training - Connecticut
+ALD162,Ultrasound Technologist-Pediatrics.,Ultrasound Technologist - Pediatrics,N/A
+ALD164,Cardiovascular Operating Room Technologist - Pediatrics,Cardiovascular Operating Room (CVOR) Technologist - Pediatrics,N/A
+ALD165,Computed Tomography (CT) Technician - Pediatrics,Computed Tomography (CT) Technologist - Pediatrics,N/A
+NC25,Unit Clerk/Coordinator,Unit Clerk/Coordinator,N/A
+ALD43,Medical Technologist / Clinical Laboratory Scientist,Medical Technologist / Clinical Laboratory Scientist,N/A
+CNE21,Harassment at Workplace,N/A,Harassment at Workplace - Workplace Violence
+ALD166,Clinical Tissue Registry Clerk,Clinical Tissue Registry Clerk,N/A
+NSG230,LPN - Developmental Disabilities,LPN / LVN - Developmental Disabilities,N/A
+NSG179,RN - First Assistant (RNFA),RN - First Assistant (RNFA),N/A
+ALD168,MEDICAL ASSISTANT MEDICAL ‚Äì SURGICAL,Medical Assistant - Medical Surgical,N/A
+NSG232,RN - Clinical Documentation and Improvement,RN - Clinical Documentation and Improvement,N/A
+ALD118,Radiation Therapist,Radiation Therapist,N/A
+NSG233,LPN/LVN - Geriatrics,LPN / LVN - Geriatrics,N/A
+MOD12,2-Hour California Sexual Harassment Training,N/A,2-Hour Sexual Harassment Prevention Training - California
+NSG235,LPN / LVN - Post Anesthesia Care Unit (PACU),LPN / LVN - Post Anesthesia Care Unit (PACU),N/A
+NSG236,LPN / LVN - Case Manager,LPN / LVN - Case Manager,N/A
+NSG237,LPN/LVN - Drug Rehabilitation,LPN / LVN - Drug Rehabilitation,N/A
+NSG238,CNA - Drug Rehabilitation,CNA - Drug Rehabilitation,N/A
+NSG239,LPN / LVN - Intensive Care Unit (ICU),LPN / LVN - Intensive Care Unit (ICU),N/A
+MOD25,4-Hour Dementia Care Training,N/A,4-Hour Dementia Care Training
+MOD64,1-Hour Post-Hospitalization Education in Handling Stroke Patients Module,N/A,1-Hour Post-Hospitalization Education Stroke Training
+MOD49,12-Hour Dementia Care Bundle Training Course,N/A,12-Hour Dementia Care Bundle Training
+ALD163,Magnetic Resonance Imaging (MRI) Technologist - Pediatrics,Magnetic Resonance Imaging (MRI) Technologist - Pediatrics,N/A
+NSG240,LPN / LVN - Labor and Delivery,LPN / LVN - Labor and Delivery,N/A
+NC41,Proofreading,Proofreading,N/A
+CNE11,OSHA for Healthcare Personnel,N/A,OSHA for Healthcare Personnel
+CNE32,OSHA for Healthcare Personnel - Spanish Version,N/A,OSHA for Healthcare Personnel - Spanish Version
+NSG241,LPN/LVN - Obstetric and Gynecology,LPN / LVN - Obstetric and Gynecology,N/A
+Nurse Practitioner,Nurse Practitioner (Adult),Nurse Practitioner - Adult,N/A
+NSG242,LPN/LVN Stepdown-Intermediate Care-Progressive Care Unit,LPN / LVN - Stepdown / Intermediate Care / Progressive Care Unit (PCU),N/A
+NPSG242,LPN/LVN - Operating Room,LPN / LVN - Operating Room,N/A
+NSG243,LPN/LVN - Operating Room,LPN / LVN - Operating Room,N/A
+NSG244,RN - Virtual Nurse - Medical Surgical,RN - Virtual Nurse - Medical-Surgical,N/A
+NSG245,RN - Virtual Nurse - Intensive Care Unit (ICU),RN - Virtual Nurse - Intensive Care Unit (ICU),N/A
+ALD28,Physical Therapy Assistant,Physical Therapy Assistant,N/A
+NSG104,RN - Operating Room (OR)/ Perioperative ‚Äì Pediatrics,RN - Operating Room (OR) / Perioperative – Pediatrics,N/A
+NSG246,RN ‚Äì Operating Room (OR) Preoperative - Pediatrics,RN - Operating Room- Preoperative - Pediatrics,N/A
+ALD98,Vascular Technologist,Vascular Technologist,N/A
+ALD169,Licensed Professional Counselor,Licensed Professional Counselor,N/A
+NSG118,RN - Medical - Surgical,RN - Medical - Surgical,N/A
+NSG248,RN - Stress Laboratory Technologist,RN - Stress Laboratory Technologist,N/A
+NSG43,LPN/LVN - Medication Exam,LPN / LVN - Medication Exam,N/A
+NSG43,LPN/LVN - Medication Exam,LPN / LVN - Medication Exam,N/A
+ALD170,Juvenile Custody Services Specialist,Juvenile Custody Services Specialist,N/A
+MOD15,8-Hour Dementia Care Training,N/A,8-Hour Dementia Care Training
+MOD15,8-Hour Dementia Care Training,N/A,8-Hour Dementia Care Training
+NSG249,RN - ENT / Otolaryngology,RN - ENT Otolaryngology,N/A
+ALD171,Speech Language Pathologist Assistant,Speech Language Pathologist Assistant (SLPA),N/A
+ALD172,Speech Language Pathologist Assistant - School-based,Speech Language Pathologist Assistant (SPLA) - School Based,N/A
+NSG146,RN - Labor and Delivery Medication,RN - Labor and Delivery Medication,N/A
+NSG82,RN - Intensive Care Unit (ICU),RN - Intensive Care Unit (ICU),N/A
+NSG94,RN - Case Manager,RN - Case Manager,N/A
+ALD46,Physical Therapist (PT),Physical Therapist (PT),N/A
+NC42,Paraeducator,Paraeducator,N/A
+ALD19,Nuclear Medicine Technologist,Nuclear Medicine Technologist,N/A
+Psych Tech,Psychiatric Technician,Mental Health Technician,N/A
+ALD173,Blood Collection,Blood Collection,N/A
+CNE19,HIPAA/Data Privacy Act,N/A,HIPAA/Data Privacy Act
+NSG250,RN - Radiology,RN - Radiology / Diagnostic Imaging,N/A
+NSG251,RN - SEDATION,RN - Sedation,N/A
+NSG05,RN - Cardiovascular Intensive Care Unit (CVICU),RN - Cardiovascular Intensive Care Unit (CVICU),N/A
+NSG223,RN - Pediatric Cardiovascular Intensive Care Unit (CV ICU),RN - Cardiovascular Intensive Care Unit (CVICU) - Pediatrics,N/A
+NSG196,Basic EKG With Lethal rhythms,Basic EKG with Lethal Rhythms,N/A
+NSG252,RN-Acute Care Practitioner,RN - Acute Care Practitioner,N/A
+NSG102,RN - Medical-Surgical - Telemetry,RN - Medical-Surgical - Telemetry,N/A
+NSG148,RN - Psychiatric ‚Äì Adult,RN - Mental Health - Adult,N/A
+ALD174,Wound Care Technician,Wound Care Technician,N/A
+ALD176,Behavioral Health Technician,Behavioral Health Technician,N/A
+ALD177,Respiratory Technician,Respiratory Technician,N/A
+ALD178,Interim Nursing Home Administrator,Interim Nursing Home Administrator,N/A
+ALD179,Rehabilitation Technician,Rehabilitation Technician,N/A
+ALD180,Positron Emission Tomography (PET) Scan Technologist,Positron Emission Tomography (PET)  Scan Technologist,N/A
+NSGALD03,Boundaries for Healthcare Training,Boundaries for Healthcare Training,N/A
+NSG254,NDQNI Skin Assessment,N/A,NDQNI Skin Assessment
+NSG79,RN - Hospice,RN - Hospice,N/A
+NC43,Workplace Violence Education - California,Workplace Violence Education - California,N/A
+ALD119,PT - Home Health,Physical Therapist - Home Health,N/A
+ALD32,School Based Speech Language Therapist,Speech Language Pathologist - School Based,N/A
+ALD32,School Based Speech Language Therapist,Speech Language Pathologist - School Based,N/A
+NSG170,RN - Cardiovascular Operating Room (CVOR),RN - Cardiovascular Operating Room (CVOR),N/A
+ALD181,Behavioral Therapist,Behavioral Therapist,N/A
+ALD182,REGISTERED BEHAVIOR TECHNICIAN (RBT),Registered Behavior Technician (RBT),N/A
+NC44,School Counselor,School Counselor,N/A
+NC45,General Education Teacher,General Education Teacher,N/A
+ALDNC01,Early Intervention Specialist,Early Intervention Specialist,N/A
+ALDNC02,Special Education Teacher,Special Education Teacher,N/A
+ALDNC03,Adapted Physical Education Teacher,Adapted Physical Education Teacher,N/A
+ALDNC04,Reading Specialist,Reading Specialist,N/A
+NSG212,RN ‚Äì Flu Clinic,RN - Flu Clinic,N/A
+NC46,Instructional Aide,Instructional Aide,N/A
+NC47,Teacher of Deaf and Hard of Hearing,Teacher of Deaf and Hard of Hearing,N/A
+NC48,Coaches,Coaches,N/A
+NC49,Teacher of the Visually Impaired,Teacher of the Visually Impaired,N/A
+NC50,American Sign Language Interpreter,American Sign Language Interpreter,N/A
+NC51,Behavior Intervention Specialist,Behavior Intervention Specialist,N/A
+NSG133,RN - Emergency Room - Adult/General,RN - Emergency Room - Adult/General,N/A
+NSGALD04,Caregiver - Assisted Living,Caregiver - Assisted Living,N/A
+NSG183,RN - Immunization,RN - Immunization,N/A
+ALD183,Radiology Assistant - Xray,Radiology Assistant – Xray,N/A
+NC52,Digital & Automation (D&A) 3D Applications Specialist,Digital & Automation (D&A) 3D Applications Specialist,N/A
+ALD39,Radiology Technologist,Radiology Technologist,N/A
+NSGALD04,Caregiver - Assisted Living,Caregiver - Assisted Living,N/A
+ALD67,Respiratory Therapist ‚Äì General,Respiratory Therapist – General,N/A
+MOD70,Mental Health and Older Adults,1-Hour Mental Health Among Older Adults,N/A
+MOD71,1-Hour Trauma-Informed Care Training,Trauma-Informed Care,N/A
+NSG112,RN - Infection Control,RN - Infection Control,N/A
+NSG255,RN - Fertility,RN - Fertility,N/A
+NC53,FINANCIAL ANALYST,Financial Analyst,N/A
+NC54,Executive Assistant,Executive Assistant,N/A
+ALD184,Direct Support Professional (DSP),Direct Support Professional (DSP),N/A
+ADNC06,Board Certified Behavior Analyst,Board Certified Behavior Analyst,N/A
+NSG90,RN - Intensive Care Unit (ICU) - Pediatric,RN - Intensive Care Unit - Pediatrics (PICU),N/A
+NSG22,RN - Emergency Room Medication,RN - Emergency Room Medication,N/A
+CNE35,6-Hour Suicide Prevention Training for Washington Healthcare Professionals,N/A,6-Hour Suicide Prevention Training for Washington Healthcare Professionals
+MOD69,1-Hour Communication and People with Dementia,N/A,Communication and People with Dementia
+ALD10,Electroencephalogram (EEG) Technologist,Electroencephalogram (EEG) Technologist,N/A
+ALD45,Pharmacist,Pharmacist,N/A
+ALD65,Pharmacy Technician Medication,Pharmacy Technician Medication,N/A
+ALD185,Pharmacy Logistics Technician,Pharmacy Logistics Technician,N/A
+ALD104,Licensed Master Social Worker (LMSW),Licensed Master Social Worker,N/A
+ALD02,Behavioral Health Clinician,Behavioral Health Clinician,N/A
+MOD72,1-Hour Dementia Care Training,N/A,1-Hour Dementia Care Training
+MOD23,2-Hour Chicago-Illinois Sexual Harassment Training with Bystander Intervention,N/A,2-Hour Sexual Harassment Prevention Training - Illinois
+MOD24,3-Hour Chicago-Illinois Sexual Harassment Manager Training with Bystander Intervention,N/A,3-Hour Illinois Sexual Harassment Prevention Manager Training with Bystander Intervention
+MOD66,Sexual Harassment Prevention Training - New York,N/A,1-Hour Sexual Harassment Prevention Training - New York
+MOD22,1-Hour Illinois Sexual Harassment Training,N/A,1-Hour Illinois Sexual Harassment Prevention Training
+NSG07,CNA - Dementia Care,CNA - Dementia Care,N/A
+NSG247,Minimum Data Set (MDS) Coordinator,Minimum Data Set (MDS) Coordinator,N/A
+ALD37,Certified Surgical Technologist First Assist,Certified Surgical Technologist First Assistant,N/A
+MOD71,1-Hour Trauma-Informed Care Training,N/A,Trauma-Informed Care
+MOD74,Care of LGBTQ Residents in Nursing Facilities in California,N/A,Care of LGBTQ Residents in Nursing Facilities in California
+MOD75,Nevada Cultural Competency/Diversity,N/A,Nevada Cultural Competency/Diversity
+NSG40,LPN/LVN - Long Term Care,LPN / LVN - Long Term Care,N/A
+NSG256,RN - Pediatric Intensive Care Unit (PICU) - Transport,RN - Pediatric Intensive Care Unit (PICU) - Transport,N/A
+ALD186,Surgical Technologist - Transplant,Surgical Technologist - Transplant,N/A
+NSG257,RN - Access Center Nurse,RN - Access Center,N/A
+ALD07,Cytotechnician,Cytotechnician,N/A
+ALD08,Cytotechnologist,Cytotechnologist,N/A
+NSG145,RN - Medication/Pharmacology - General,RN - Medication/Pharmacology - General,N/A
+MOD73,1-Hour Sexual Harassment Prevention Training - California,N/A,1-Hour Sexual Harassment Prevention Training - California
+CNE24,Core Concepts in Healthcare - Allied / Non - Nursing,Core Concepts in Healthcare - Allied / Non - Nursing,N/A
+CNE23,Core Concepts in Healthcare - Nursing,Core Concepts in Healthcare - Nursing,N/A
+NSG17,RN-Clinic/Ambulatory,RN - Ambulatory / Clinic,N/A
+NSG258,"RN - Labor, Deliver, Recovery, Postpartum (LDRP)","RN - LDRP (Labor, Deliver, Recovery, Postpartum)",N/A
+ALD42,Mammogram Technologist,Mammogram Technologist,N/A
+NDQA,Nursing Director Quality Analyst,None,N/A
+NSG77,Basic EKG,Basic EKG,N/A
+ALD111,Interim Director of Laboratory,Director of Laboratory,N/A
+ALD68,Electrophysiology Technologist,Electrophysiology Technologist,N/A
+ALD167,Electroencephalogram (EEG) Technician,Electroencephalogram (EEG) Technologist,N/A
+MOD76,Minnesota Home Health and Hospice Training Module,N/A,Home Health and Hospice Training Annual - Minnesota
+NSG259,RN - Clinical Risk Management Specialist,RN - Clinical Risk Management Specialist,N/A
+NSG260,RN- Private Duty Home Care,RN - Private Duty Home Care,N/A
+NSG75,RN - Telemetry,RN - Telemetry,N/A
+ALD187,Pharmacy Technician - Chemotherapy,Pharmacy Technician - Chemotherapy,N/A
+CNE36,3-Hour Suicide Prevention Training for Washington Physical Therapists,N/A,3-Hour Suicide Prevention Training for Washington Physical Therapists
+NSG73,RN - Stepdown/Intermediate Care/Progressive Care Unit (PCU),RN - Stepdown/Intermediate Care/Progressive Care (PCU),N/A
+NSG261,RN - Navigator,RN - Navigator,N/A
+ALD190,Cardiac Technician,Cardiac Technician,N/A
+NSG93,RN - Cardiac Catheterization Laboratory,RN - Cardiac Catheterization Laboratory,N/A
+MOD78,Dementia Care - New Mexico,N/A,Dementia Care - New Mexico
+NSG197,Advanced EKG With Lethal rhythms,Advanced EKG with Lethal Rhythms,N/A
+NSG263,RN - Clinical Special Needs Coordinator,RN - Clinical Special Needs Coordinator,N/A
+ALD191,Master Social Worker,Master Social Worker,N/A
+NSG264,RN - Medical Unit,RN - Medical Unit,N/A
+NSG265,RN - Employee Health,RN - Employee Health,N/A
+ALD108,Sterile Processing Technician (SPT),Sterile Processing Technician,N/A
+ALD67,Respiratory Therapist ‚Äì General,Respiratory Therapist – General,N/A
+NSG35,LPN/LVN - Home Health,LPN / LVN - Home Health,N/A
+ALD75,Dental Assistant,Dental Assistant,N/A
+NSG109,Advanced EKG,Advanced EKG,N/A
+CNE34,Management of Assaultive Behavior (AB508/SB-1299): Workplace Violence Prevention Module,N/A,Management of Assaultive Behavior (AB508/SB-1299): Workplace Violence Prevention Module
+CNE01,Active Shooter Preparedness,N/A,Active Shooter Preparedness
+MOD32,Powered Industrial Trucks,N/A,Powered Industrial Trucks
+MOD28,Occupational Noise Exposure,N/A,Occupational Noise Exposure
+Test 0202,Test 0202,None,N/A
+NSG174,RN - Rapid Response,RN - Rapid Response,N/A
+NSG173,RN - Urgent Care,RN - Urgent Care,N/A
+MOD26,Control of Hazardous Energy (Lockout/Tagout),N/A,None
+ALD121,Registered Cardiovascular Invasive Specialist (RCIS),Registered Cardiovascular Invasive Specialist (RCIS),N/A
+ALD120,Licensed Acupuncturist,Licensed Acupuncturist,N/A
+ALD117,Psychiatric Technician,Psychiatric Technician,N/A
+ALD116,Physician Assistant (PA),Physician Assistant (PA),N/A
+ALD115,Mental Health Aide (MHA) - Adult,Mental Health Aide (MHA) - Adult,N/A
+ALD114,Certified Massage Therapist,Certified Massage Therapist,N/A
+ALD113,Certified Athletic Trainer,Certified Athletic Trainer,N/A
+NSG172,Monkeypox Vaccinator,Monkeypox Vaccinator,N/A
+ALD112,Unlicensed Social Worker,Unlicensed Social Worker,N/A
+ALD109,Breast Ultrasound,Breast Ultrasound,N/A
+ALD107,Polysomnographer,Polysomnographer,N/A
+ALD106,School Psychologist,Psychologist - School Based,N/A
+ALD103,Licensed Genetic Counselor,Licensed Genetic Counselor,N/A
+ALD102,Licensed Clinical Social Worker,Licensed Clinical Social Worker,N/A
+ALD100,Youth and Family Specialist,Youth and Family Specialist,N/A
+ALD99,Vascular Ultrasound,Vascular Ultrasound,N/A
+ALD96,Telehealth Technician,Telehealth Technician,N/A
+ALD94,Substance Abuse Navigator,Substance Abuse Navigator,N/A
+ALD93,Study Coordinator,Study Coordinator,N/A
+ALD92,Sleep Technician,Sleep Technician,N/A
+ALD91,Research Pharmacist,Research Pharmacist,N/A
+ALD90,Registered Dietitian,Registered Dietitian,N/A
+ALD89,Radiation Oncology Physicist,Radiation Oncology Physicist,N/A
+ALD88,Psychologist,Psychologist,N/A
+ALD87,Perfusionist,Perfusionist,N/A
+ALD86,Pathologist Assistant,Pathologist Assistant,N/A
+ALD85,Optometrist,Optometrist,N/A
+ALD84,Optometric Technician,Optometric Technician,N/A
+ALD83,Ophthalmologist,Ophthalmologist,N/A
+ALD82,Ophthalmic Technician,Ophthalmic Technician,N/A
+ALD81,Obstetric Ultrasound,Prenatal Sonography,N/A
+ALD80,Interim Radiology Director,Interim Radiology Director,N/A
+ALD79,Epidemiologist,Epidemiologist,N/A
+ALD78,Electrophoresis Technician,Electrophoresis Technician,N/A
+ALD77,Dosimetrist,Dosimetrist,N/A
+ALD76,Dental Hygienist,Dental Hygienist,N/A
+ALD74,Clinical Trial Navigator,Clinical Trial Navigator,N/A
+ALD73,Chiropractor Assistant,Chiropractor Assistant,N/A
+ALD72,Chiropractor,Chiropractor,N/A
+ALD71,Audiologist,Audiologist,N/A
+ALD70,Abdominal Ultrasound,Abdominal Ultrasound,N/A
+ALD69,Genomics Technician,Genomics Technician,N/A
+MOD19,Left Ventricular Assist Device (LVAD),N/A,Left Ventricular Assist Device (LVAD)
+CNE30,Environmental Safety,N/A,Environmental Safety
+CNE28,"Fraud, Waste and Abuse",N/A,"Fraud, Waste and Abuse"
+ALD64,Mental Health Technician,Mental Health Technician,N/A
+ALD62,Dietary Aide,Dietary Aide,N/A
+NSG171,RN - Electrophysiology,RN - Electrophysiology,N/A
+CNE27,Advance Directive,N/A,Advance Directive
+CNE26,Patient Safety,N/A,Patient Safety
+CNE25,Restraints,N/A,Restraints
+CNE22,Suicide Prevention,N/A,Suicide Prevention
+ALD61,Health Educator,Health Educator,N/A
+NSG169,LPN/LVN Telemetry,LPN/LVN Telemetry,N/A
+ALD60,Respiratory Therapist - Pharmacology,Respiratory Therapist - Medication,N/A
+NSG168,RN - Postpartum,RN - Postpartum,N/A
+NSG167,RN - Peripherally Inserted Central Catheter (PICC),RN - Peripherally Inserted Central Catheter (PICC),N/A
+NSG166,RN - Operating Room (OR) - Pre-Operative,RN - Operating Room (OR) - Pre-Operative,N/A
+ALD59,Respiratory Therapist – Pediatrics,Respiratory Therapist – Pediatrics,N/A
+ALD58,Respiratory Therapist (RT) - LTAC,Respiratory Therapist - Long Term Acute Care (LTAC),N/A
+ALD57,Mechanical Ventilation,Mechanical Ventilation,N/A
+NSG165,RN - Assisted Living,RN - Assisted Living,N/A
+NSGALD02,Director,Director,N/A
+NSGALD01,Manager,Manager,N/A
+MOD17,End of Life Care,N/A,End of Life Care
+NSG147,RN - Cardiovascular Medication,RN - Cardiovascular Medication,N/A
+NC35,Advanced Math Exam,Advanced Math,N/A
+NC34,Basic Math,Basic Math,N/A
+NSG164,RN/LPN/LVN - Dementia Care,none,none
+NSG163,RN - NICU/PICU EKG,RN - Neonatal Intensive Care Unit (NICU) / Pediatric Intensive Care Unit (PICU) EKG,N/A
+NSG162,RN - Neuro Intensive Care Unit (ICU) Medication,RN - Neurology Intensive Care Unit (ICU) Medication,N/A
+NSG161,Hourly Rounding and Patient Handoff,Hourly Rounding and Patient Handoff,N/A
+NSG160,Blood Administration,Blood Administration,N/A
+NSG159,RN - Concierge,RN - Concierge,N/A
+NSG158,RN - Long Term Care Pharmacology,RN - Long Term Care Medication,N/A
+NSG157,CNA - Correctional,CNA - Correctional,N/A
+NSG127,Anticoagulation,Anticoagulation,N/A
+NSG156,Home Health IV Therapy Medication,RN - Home Health IV Therapy Medication,N/A
+NSG155,CNA - Rehab,CNA - Rehab,N/A
+NSG154,CNA - Progressive Care Unit (PCU),CNA - Progressive Care Unit (PCU),N/A
+NSG152,CNA - Long Term Acute Care (LTAC),CNA - Long Term Acute Care (LTAC),N/A
+NSG151,RN - Urology,RN - Urology,N/A
+NSG150,RN - Cardiovascular Progressive Care Unit (PCU),RN - Cardiovascular Progressive Care Unit (PCU),N/A
+NSG149,RN - Psychiatric Medications,RN - Mental Health Medications,N/A
+NSG144,LPN/LVN - School,LPN / LVN - School,N/A
+NSG143,LPN/LVN – Pediatrics,LPN / LVN - Pediatrics,N/A
+NSG142,LPN/LVN - Clinic Outpatient Medication,LPN / LVN - Clinic / Outpatient Medication,N/A
+NSG141,LPN/LVN - Emergency Room,LPN / LVN - Emergency Room,N/A
+NSG140,LPN/LVN - Crisis Care,LPN / LVN - Crisis Care,N/A
+NSG139,LPN/LVN - Correctional,LPN / LVN - Correctional,N/A
+NSG138,RN - Flight,RN - Flight,N/A
+NSG137,RN - Triage,RN - Triage,N/A
+NSG136,RN - Intravenous (IV) Push,RN - Intravenous (IV) Push,N/A
+NSG135,RN - Intravenous (IV) Drips,RN - Intravenous (IV) Drips,N/A
+NSG134,RN - Intravenous Therapy,RN - Intravenous Therapy,N/A
+NC33,Utilization Management Specialist,Utilization Management Specialist,N/A
+NC32,Tumor Registrar,Tumor Registrar,N/A
+NC31,Scribe,Scribe,N/A
+NC30,Patient Scheduler,Patient Scheduler,N/A
+NC29,Patient Greeter,Patient Greeter,N/A
+NC28,Patient Access Representative / Intake Coordinator,Patient Access Representative / Intake Coordinator,N/A
+NC27,Microsoft Excel,Microsoft Excel,N/A
+NC26,Microsoft Word,Microsoft Word,N/A
+NC24,Medical Records Clerk,Medical Records Clerk,N/A
+NC23,Medical Collector,Medical Collector,N/A
+NC22,Medical Coder (Outpatient),Medical Coder (Outpatient),N/A
+NC21,Medical Coder (Inpatient),Medical Coder (Inpatient),N/A
+NSG132,CNA - Oncology,CNA - Oncology,N/A
+NSG131,RN - Covid-19 Vaccinator,RN - Covid-19 Vaccinator,N/A
+NSG130,RN - Crisis Care,RN - Crisis Care,N/A
+NSG129,CNA - Acute Rehab,CNA - Acute Rehab,N/A
+NSG128,RN - Acute Care,RN - Acute Care,N/A
+NSG125,RN - Stroke Care,RN - Stroke Care,N/A
+NSG124,RN - Quality Improvement,RN - Quality Improvement,N/A
+NSG123,RN - Psychiatric - Pediatric,RN - Mental Health - Pediatrics,N/A
+NSG122,RN - Post Anesthesia Care Unit (PACU),RN - Post Anesthesia Care Unit (PACU),N/A
+NSG121,RN - Hematology Oncology - Pediatric,RN - Hematology Oncology - Pediatric,N/A
+NSG120,RN - Neurology,RN - Neurology,N/A
+NSG119,RN - Neurologic Intensive Care Unit (ICU),RN - Neurologic Intensive Care Unit (ICU),N/A
+NSG117,RN - Long-Term Care,RN - Long Term Care,N/A
+NSG116,RN - Fetal Monitoring,RN - Fetal Monitoring,N/A
+NSG115,CNA - School_School Nurse Assistant,CNA – School/School Nurse Assistant,N/A
+NSG114,CNA - Adult/General,CNA - Adult/General,N/A
+ALD56,Speech and Language Pathologist - Pediatric,Speech Language Pathologist - Pediatrics,N/A
+ALD55,Medical Assistant Pharmacology,Medical Assistant Pharmacology,N/A
+ALD54,Prenatal Sonography,Prenatal Sonography,N/A
+ALD53,Emergency Room Technician,Emergency Room Technician,N/A
+ALD52,Nursing Station Technician,Nursing Station Technician,N/A
+ALD51,Surgical First Assistant,Surgical First Assistant,N/A
+ALD50,Cardiovascular Operating Room (CVOR) Technician,Cardiovascular Operating Room (CVOR) Technologist,N/A
+ALD49,Speech Language Therapist,Speech Language Pathologist,N/A
+ALD48,Registered Art Therapist,Registered Art Therapist,N/A
+ALD47,Recreation Therapy Aide,Recreation Therapy Aide,N/A
+ALD44,Personal Support Specialist (PSS),Personal Support Specialist (PSS),N/A
+NC20,Medical Biller,Medical Biller,N/A
+NC19,Material Handler,Material Handler,N/A
+NC18,Human Resource Representative,Human Resource Representative,N/A
+NC17,Hand Hygiene Observer,Hand Hygiene Observer,N/A
+NC16,Food Service Technician,Food Service Technician,N/A
+NC15,Facility Security Officer,Facility Security Officer,N/A
+NC14,Environmental Services Technician (EVS)/Housekeeping,Environmental Services Technician (EVS)/Housekeeping,N/A
+NC13,Enrollment Specialist,Enrollment Specialist,N/A
+NC12,Director of Environmental Services (EVS) - Laundry,Director of Environmental Services (EVS) - Laundry,N/A
+NC11,Dining Room Care Manager,Dining Room Care Manager,N/A
+NC10,Data Entry Clerk,Data Entry Clerk,N/A
+NC08,Covid-19 Parking Lot Attendant,Covid-19 Parking Lot Attendant,N/A
+NC09,Customer Service Representative,Customer Service Representative,N/A
+NC07,COVID-19 Observer Personnel (Vaccine Observer),COVID-19 Observer Personnel (Vaccine Observer),N/A
+NC06,Contact Tracer,Contact Tracer,N/A
+NC05,Clinical Authorization Representative,Clinical Authorization Representative,N/A
+NC04,Claims Examiner,Claims Examiner,N/A
+NC03,Admitting Representative,Admitting Representative,N/A
+NC02,Accounts Payable Specialist,Accounts Payable Specialist,N/A
+NC01,Accountant Clerk,Accountant Clerk,N/A
+NSG113,RN - TeleHealth,RN - TeleHealth,N/A
+CNE20,Proper Body Mechanics,N/A,Proper Body Mechanics
+CNE18,Patient Fall Prevention,N/A,Patient Fall Prevention
+CNE17,Pain Management,N/A,Pain Management
+CNE16,Medication Safety,N/A,Prevention of Medical Errors
+CNE15,Fire-Electrical Safety Standard,N/A,Fire and Electrical Safety Standards
+CNE14,Cultural Competency_Diversity,N/A,Cultural Competency/Diversity
+CNE13,Tuberculosis,N/A,Tuberculosis
+NSG111,RN - Discharge Planning,RN - Discharge Planning,N/A
+NSG110,RN - Antepartum,RN - Antepartum,N/A
+CNE10,LGBT Education,N/A,LGBT Education
+CNE09,Domestic Violence,N/A,"Abuse Training: Elderly, Child, and Domestic Violence"
+CNE07,Healthcare Ethics,N/A,Healthcare Ethics
+CNE06,Emergency Preparedness_Disaster Safety,N/A,Emergency Preparedness/Disaster Safety
+CNE05,Elderly Abuse,N/A,Elderly Abuse
+CNE04,Child Abuse,N/A,Child Abuse
+ALD41,School Based Occupational Therapy Assistant (OTA),Occupational Therapist Aide (OTA) - School Based,N/A
+ALD38,Monitor Technician,Monitor Technician,N/A
+CNE03,Bloodborne Pathogens,N/A,Bloodborne Pathogens
+CNE01,Active Shooter Preparedness,N/A,Active Shooter Preparedness
+NSG105,RN - Operating Room (OR) Medication,RN - Operating Room (OR) Medications,N/A
+NSG106,RN - Pediatric Medication,RN - Pediatric Medication,N/A
+NSG107,RN - Research,RN - Research,N/A
+NSG108,Sitter,Sitter,N/A
+NSG101,RN - Long Term Care - Skilled Nursing Facility,RN - Long Term Care - Skilled Nursing Facility,N/A
+NSG99,RN - Intermediate Care Unit - Pediatric,RN - Stepdown / Intermediate Care Unit / Transitional Care Unit (TCU) - Pediatrics,N/A
+NSG98,RN - Gynecology,RN - Gynecology,N/A
+NSG97,RN - Geriatric,RN - Geriatrics,N/A
+NSG96,RN - Emergency Room - Pediatric,RN - Emergency Room - Pediatrics,N/A
+NSG95,RN - Critical Access Hospital,RN - Critical Access Hospital,N/A
+NSG92,RN - Cardiac Catheterization Laboratory Medication,RN - Cardiac Catheterization Laboratory Medication,N/A
+NSG91,RN - Intensive Care Unit Medication - Pediatric,RN - Pediatric Intensive Care Unit (PICU) Medication,N/A
+NSG89,RN - Health Educator,RN - Health Educator,N/A
+NSG87,RN - Covid-19 Tester - School Based,RN - Covid-19 Tester - School Based,N/A
+NSG86,RN - Covid-19 Screening_Immunization,RN - Covid-19 Screening / Immunization,N/A
+NSG85,Certified Residential Medication Aide,Certified Residential Medication Aide,N/A
+NSG84,RN - Long Term Acute Care (LTAC),RN - Long Term Acute Care (LTAC),N/A
+NSG83,RN - Intensive Care Unit Medication,RN - Intensive Care Unit (ICU) Medication,N/A
+NSG81,RN - Intensive Care Unit (ICU) - Trauma,RN - Intensive Care Unit (ICU) - Trauma,N/A
+NSG80,RN - Intensive Care Unit (ICU) - Surgical,RN - Intensive Care Unit - Surgical (SICU),N/A
+NSG78,RN - Hospice Palliative Care Medication,RN - Hospice Palliative Care Medication,N/A
+ALD36,Paramedic,Paramedic,N/A
+ALD35,Emergent Medical Technician (EMT),Emergency Medical Technician (EMT),N/A
+NSG76,RN - Utilization Review,RN - Utilization Review,N/A
+NSG74,RN - Supervisor,RN - Supervisor,N/A
+NSG72,RN - School,RN - School,N/A
+NSG71,RN - School Medication,RN - School Medication,N/A
+NSG70,RN - Rheumatologic,RN - Rheumatology,N/A
+NSG69,RN - Public Health,RN - Public Health,N/A
+NSG68,RN - Pediatric,RN - Pediatrics,N/A
+NSG67,RN - Pain Management,RN - Pain Management,N/A
+NSG66,RN - Orthopedic,RN - Orthopedic,N/A
+NSG65,RN - Operating Room (OR) - Scrub,RN - Operating Room (OR) - Scrub,N/A
+NSG64,RN - Operating Room (OR) - Circulating,RN - Operating Room (OR) - Circulating,N/A
+NSG63,RN - Oncology,RN - Oncology,N/A
+NSG62,RN - Oncology Medication,RN - Oncology Medication,N/A
+NSG61,RN - Occupational Health,RN - Occupational Health,N/A
+NSG60,RN - Observation Unit,RN - Observation Unit,N/A
+NSG59,RN - Neuro Progressive Care Unit (PCU),RN - Stepdown / Intermediate Care Unit / Progressive Care Unit (PCU) - Neurology,N/A
+NSG58,RN - Neonatal Intensive Care Unit (NICU),RN - Neonatal Intensive Care Unit (NICU),N/A
+NSG56,RN - Mother-Baby and Nursery,RN - Mother-Baby and Nursery,N/A
+NSG55,RN - Medical-Surgical - Oncology,RN - Medical-Surgical - Oncology,N/A
+NSG54,RN - Medical-Surgical - Neurologic,RN - Medical-Surgical - Neurologic,N/A
+NSG53,RN - Medical Intensive Care Unit (MICU),RN - Medical Intensive Care Unit (MICU),N/A
+NSG52,RN - Maternal Newborn Medication,RN - Maternal Newborn Medication,N/A
+NSG100,RN - Labor and Deilvery,RN - Labor and Delivery,N/A
+NSG51,PCA_PCT - Medical Surgical,PCA / PCT - Medical Surgical,N/A
+NSG50,PCA_PCT - General,PCA / PCT - General,N/A
+NSG49,PCA_PCT - Emergency Room,PCA / PCT - Emergency Room,N/A
+NSG48,PCA_PCT - Clinic,PCA / PCT - Clinic,N/A
+NSG47,LPN_LVN - Skilled Nursing Facility,LPN / LVN - Skilled Nursing Facility,N/A
+NSG46,LPN_LVN - Public Health,LPN / LVN - Public Health,N/A
+NSG45,LPN_LVN - Psychiatric,LPN / LVN - Mental Health,N/A
+NSG44,LPN_LVN - Occupational Health,LPN / LVN - Occupational Health,N/A
+NSG42,LPN_LVN - Medical-Surgical,LPN / LVN - Medical-Surgical,N/A
+NSG41,LPN_LVN - Medical Oncology,LPN / LVN - Medical Oncology,N/A
+NSG39,LPN_LVN - Long Term Acute Care (LTAC),LPN / LVN - Long Term Acute Care (LTAC),N/A
+NSG37,LPN_LVN - Immunization,LPN / LVN - Immunization,N/A
+NSG34,LPN_LVN - Dialysis,LPN / LVN - Dialysis,N/A
+NSG33,LPN_LVN - Adult/General,LPN / LVN - Adult / General,N/A
+ALD34,Dialysis Technician,Dialysis Technician,N/A
+MOD03,Hand Hygiene,N/A,Hand Hygiene
+CNE29,Hazardous Chemicals,N/A,Hazardous Chemicals
+MOD05,Infant Abduction,N/A,Infant Abduction
+MOD06,Latex Allergy,N/A,Latex Allergy
+MOD07,Medical Device Safety,N/A,Medical Device Safety
+MOD08,Moderate Sedation,N/A,Moderate (Conscious) Sedation
+MOD09,MRI Safety,N/A,MRI Safety
+MOD10,Substance Abuse in the Workplace,N/A,Substance Abuse in the Workplace
+MOD02,EMTALA,N/A,EMTALA
+NSG32,LPN_LVN - Clinic_Ambulatory,LPN / LVN - Clinic / Ambulatory,N/A
+ALD33,Substance Abuse Counselor,Substance Abuse Counselor,N/A
+ALD31,School Based Physical Therapy Aide (PTA),Physical Therapy Aide - School Based,N/A
+ALD30,School Based Physical Therapist (PT),Physical Therapist - School Based,N/A
+ALD29,Recreational Therapist,Recreational Therapist,N/A
+ALD27,Phlebotomist,Phlebotomist,N/A
+ALD26,Patient Transporter,Patient Transporter,N/A
+ALD25,Patient Care Coodinator,Patient Care Coordinator,N/A
+ALD24,Orthopedic Technician,Orthopedic Technician,N/A
+ALD21,Obstetric Technologist,Obstetric Technologist,N/A
+NSG30,RN - Interventional Radiology,RN - Interventional Radiology,N/A
+NSG29,Home Health Aide,Home Health Aide,N/A
+NSG27,RN - Home Health Medication,RN - Home Health Medication,N/A
+NSG26,RN - Gastrointestinal (GI),RN - Gastrointestinal (GI),N/A
+ALD20,Nutritionist,Nutritionist,N/A
+ALD18,Music Therapist,Music Therapist,N/A
+ALD17,Mental Health Aide (MHA) - Pediatrics,Mental Health Aide (MHA) - Pediatrics,N/A
+ALD16,Medical Laboratory Technician (MLT),Medical Laboratory Technician (MLT),N/A
+NSG25,RN - Forensic,RN - Forensic,N/A
+ALD15,Medical Assistant,Medical Assistant,N/A
+ALD14,Hyperbaric Oxygen (HBO) Technologist,Hyperbaric Oxygen (HBO) Technologist,N/A
+ALD12,Histotechnician,Histotechnician,N/A
+NSG24,RN - Endoscopy,RN - Endoscopy,N/A
+NSG23,RN - Endocrine,RN - Endocrine,N/A
+ALD11,Endoscopy Technician,Endoscopy Technician,N/A
+ALD09,Electrocardiogram (EKG) Technician,Electrocardiogram (EKG/ECG) Technician,N/A
+NSG21,RN - Dialysis,RN - Dialysis,N/A
+NSG20,RN - Covid-19 Hotline,RN - Covid-19 Hotline,N/A
+NSG19,RN - Correctional,RN - Correctional,N/A
+ALD05,Clinical Microbiologist_Clinical Lab Specialist,Clinical Microbiologist - Clinical Laboratory Specialist,N/A
+NSG18,RN - Coronary Care Unit (CCU),RN - Coronary Care Unit (CCU),N/A
+NSG16,CNA - Skilled Nursing Facility,CNA - Skilled Nursing Facility,N/A
+NSG15,CNA - Psychiatric,CNA - Mental Health,N/A
+NSG14,CNA - Pediatrics,CNA - Pediatrics,N/A
+NSG13,CNA - Operating Room,CNA - Operating Room,N/A
+NSG12,CNA - Medication Aide,CNA - Medication Aide,N/A
+ALD04,Central Supply Room (CSR) Technician,Central Supply Room (CSR) Technician,N/A
+NSG11,CNA - Medical Surgical,CNA - Medical Surgical,N/A
+ALD03,Blood Bank Technology Specialist,Blood Bank Technology Specialist,N/A
+NSG10,CNA - Long Term Care,CNA - Long-Term Care,N/A
+NSG09,CNA - Hospice Care,CNA - Hospice Care,N/A
+NSG08,CNA - Emergency Room,CNA - Emergency Room,N/A
+NSG06,CNA - Acute Care,CNA - Acute Care,N/A
+NSG04,RN - Cardiovascular,RN - Cardiovascular,N/A
+NSG03,RN - Camp,RN - Camp,N/A
+NSG02,RN - Appeals and Grievances Coordinator,RN - Appeals and Grievances Coordinator,N/A
+NSG01,RN - Acute Rehabilitation,RN - Acute Rehabilitation,N/A
+NC55,Orientation Module Test 2025,Orientation Module Test 2025,N/A
+NSG103,RN - OPERATING ROOM (OR)/ PERIOPERATIVE - ADULT,RN - Operating Room (OR) / Perioperative - Adult,N/A
+Dysrhythmia Exam,Basic EKG,Basic EKG,
+,Please Put New Items In Red,,

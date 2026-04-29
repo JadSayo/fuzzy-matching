@@ -1,0 +1,618 @@
+Old HSH Exam id
+New HSH Exam id
+Old HSH Exam name
+New HSH Exam name
+Old HSH Exam category
+New HSH Exam category
+NSG133
+
+RN - Emergency Room - Adult/General
+RN - Emergency Room - Adult/General
+Nursing Specialties
+RN
+NSG133
+
+RN - Emergency Room - Adult_General
+RN - Emergency Room - Adult/General
+Nursing Specialties
+RN
+NSG118
+
+RN - Medical - Surgical
+RN - Medical - Surgical
+Nursing Specialties
+RN
+NSG118
+
+RN - Medical-Surgical
+RN - Medical - Surgical
+Nursing Specialties
+RN
+CNE23
+
+Core Mandatory Exam (Nursing)
+Core Concepts in Healthcare - Nursing
+
+Nursing
+CNE23
+
+Core Mandatory Exam - Nursing
+Core Concepts in Healthcare - Nursing
+
+Nursing
+CNE23
+
+Core Concepts in Healthcare - Nursing
+Core Concepts in Healthcare - Nursing
+
+Nursing
+ALD95
+
+Surgical Technologist
+Surgical Technologist
+Allied Health
+Allied Health
+CNE24
+
+Core Mandatory Exam (Allied/Non-Nursing)
+Core Concepts in Healthcare - Allied / Non - Nursing
+
+Allied Health
+CNE24
+
+Core Mandatory Exam - Non-Nursing
+Core Concepts in Healthcare - Allied / Non - Nursing
+
+Allied Health
+CNE24
+
+Core Concepts in Healthcare - Allied / Non - Nursing
+Core Concepts in Healthcare - Allied / Non - Nursing
+
+Allied Health
+nat_268136
+
+National Patient Safety Goals
+National Patient Safety Goals
+
+Non-clinical
+ALD01
+
+Anesthesia Technician
+Anesthesia Technician
+Allied Health
+Allied Health
+NSG145
+
+RN - Medication/Pharmacology - General
+RN - Medication/Pharmacology - General
+Nursing Specialties
+RN
+NSG102
+
+RN - Medical Surgical - Telemetry
+RN - Medical-Surgical - Telemetry
+Nursing Specialties
+RN
+NSG102
+
+RN - Medical-Surgical - Telemetry
+RN - Medical-Surgical - Telemetry
+Nursing Specialties
+RN
+NSG122
+
+RN - Post Anesthesia Care Unit (PACU)
+RN - Post Anesthesia Care Unit (PACU)
+Nursing Specialties
+RN
+NSG01
+
+RN - Acute Rehabilitation
+RN - Acute Rehabilitation
+Nursing Specialties
+RN
+NSG43
+
+LPN/LVN Medication Exam
+LPN / LVN - Medication Exam
+Nursing Specialties
+LPN/LVN
+NSG43
+
+LPN_LVN - Medication
+LPN / LVN - Medication Exam
+Nursing Specialties
+LPN/LVN
+NSG43
+
+LPN/LVN - Medication Exam
+LPN / LVN - Medication Exam
+Nursing Specialties
+LPN/LVN
+ALD108
+
+Sterile Processing Technician (SPT)
+Sterile Processing Technician
+
+Allied Health
+ALD108
+
+Sterile Processing Technician
+Sterile Processing Technician
+
+Allied Health
+MOD21
+
+Ishihara Compliant Color Vision Exam
+Ishihara Compliant Color Vision Exam (14 Plates)
+
+Nursing, Allied
+mod21
+
+Ishihara Compliant Color Vision Exam (17 Plates)
+Ishihara Compliant Color Vision Exam (17 Plates)
+
+Nursing, Allied
+ALD11
+
+Endoscopy Technician
+Endoscopy Technician
+Allied Health
+Allied Health
+NSG73
+
+RN - Stepdown/Intermediate Care/Progressive Care (PCU) 
+RN - Stepdown/Intermediate Care/Progressive Care (PCU) 
+Nursing Specialties
+RN
+NSG73
+
+RN - Stepdown_ Intermediate Care_ Progressive Care Unit
+RN - Stepdown/Intermediate Care/Progressive Care (PCU) 
+Nursing Specialties
+RN
+NSG73
+
+RN - Stepdown/Intermediate Care/Progressive Care Unit (PCU)
+RN - Stepdown/Intermediate Care/Progressive Care (PCU) 
+Nursing Specialties
+RN
+ALD118
+
+Radiation Therapist
+Radiation Therapist
+Allied Health
+Allied Health
+NSG117
+
+RN - Long Term Care
+RN - Long Term Care
+Nursing Specialties
+RN
+NSG117
+
+RN - Long-Term Care
+RN - Long Term Care
+Nursing Specialties
+RN
+NSG40
+
+LPN/LVN - Long Term Care
+LPN / LVN - Long Term Care
+Nursing Specialties
+LPN/LVN
+NSG40
+
+LPN_LVN - Long Term Care
+LPN / LVN - Long Term Care
+Nursing Specialties
+LPN/LVN
+NSG148
+
+RN - Psychiatric â€“ Adult
+RN - Mental Health - Adult
+Nursing Specialties
+RN
+NSG148
+
+RN - Mental Health â€“ Adult
+RN - Mental Health - Adult
+Nursing Specialties
+RN
+NSG75
+
+RN - Telemetry
+RN - Telemetry
+Nursing Specialties
+RN
+NSG77
+
+Basic EKG
+Basic EKG
+Nursing Specialties
+Nursing
+NSG77
+
+Dysrhythmia Exam
+Basic EKG
+Nursing Specialties
+Nursing
+ALD92
+
+Sleep Technician
+Sleep Technician
+Allied Health
+Allied Health
+ALD105
+
+Magnetic Resonance Imaging (MRI) Technologist
+Magnetic Resonance Imaging (MRI) Technologist
+Allied Health
+Allied Health
+ALD105
+
+Magnetic Resonance Imaging (MRI) Technologist/Technician
+Magnetic Resonance Imaging (MRI) Technologist
+Allied Health
+Allied Health
+ALD97
+
+Ultrasound Technician
+Ultrasound Technologist
+Allied Health
+Allied Health
+ALD97
+
+Ultrasound Technologist
+Ultrasound Technologist
+Allied Health
+Allied Health
+ALD151
+
+Sleep for infants and Children Module
+Safe Sleep for Infants and Children
+Allied Health
+Nursing, Allied
+ALD151
+
+Safe Sleep for infants and Children
+Safe Sleep for Infants and Children
+Allied Health
+Nursing, Allied
+ALD39
+
+Radiology Technologist 
+Radiology Technologist
+Allied Health
+Allied Health
+ALD06
+
+Computed Tomography (CT) Technician
+Computed Tomography (CT) Technologist
+Allied Health
+Allied Health
+ALD06
+
+Computed Tomography (CT) Technologist
+Computed Tomography (CT) Technologist
+Allied Health
+Allied Health
+NSG05
+
+RN - Cardiovascular Intensive Care Unit (CVICU)
+RN - Cardiovascular Intensive Care Unit (CVICU)
+Nursing Specialties
+RN
+NSG82
+
+RN - Intensive Care Unit (ICU) Nurse
+RN - Intensive Care Unit (ICU)
+Nursing Specialties
+RN
+NSG82
+
+RN - Intensive Care Unit (ICU)
+RN - Intensive Care Unit (ICU)
+Nursing Specialties
+RN
+NSG100 
+
+RN - Labor and Delivery
+RN - Labor and Delivery
+Nursing Specialties
+RN
+NSG100
+
+RN - Labor and Deilvery
+RN - Labor and Delivery
+Nursing Specialties
+RN
+ALD34
+
+Dialysis Technician
+Dialysis Technician
+Allied Health
+Allied Health
+NSG39
+
+LPN/LVN Long Term Acute Care (LTAC)
+LPN / LVN - Long Term Acute Care (LTAC)
+Nursing Specialties
+LPN/LVN
+NSG39
+
+LPN_LVN - Long Term Acute Care (LTAC)
+LPN / LVN - Long Term Acute Care (LTAC)
+Nursing Specialties
+LPN/LVN
+NSG79
+
+RN - Hospice
+RN - Hospice
+Nursing Specialties
+RN
+NSG30
+
+RN - Interventional Radiology
+RN - Interventional Radiology
+Nursing Specialties
+RN
+NSG170
+
+RN - Cardiovascular Operating Room (CVOR)
+RN - Cardiovascular Operating Room (CVOR)
+Nursing Specialties
+RN
+NSG103 
+
+RN - Operating Room (OR)/ Perioperative - Adult
+RN - Operating Room (OR) / Perioperative - Adult
+Nursing Specialties
+RN
+NSG103
+
+RN - Operating Room (OR) _ Perioperative - Adult
+RN - Operating Room (OR) / Perioperative - Adult
+Nursing Specialties
+RN
+CNE08
+
+Infection Control and Prevention
+Infection Control and Prevention
+
+Nursing, Allied
+OSHA07
+
+Fire Safety
+Fire and Electrical Safety Standards
+OSHA
+Nursing, Allied
+NSG24
+
+RN - Endoscopy
+RN - Endoscopy
+Nursing Specialties
+RN
+NSG112
+
+RN - Infection Control 
+RN - Infection Control
+Nursing Specialties
+RN
+NSG64
+
+RN - Operating Room (OR) - Circulating
+RN - Operating Room (OR) - Circulating
+Nursing Specialties
+RN
+NSG166
+
+RN - Operating Room (OR) - Pre-Operative
+RN - Operating Room (OR) - Pre-Operative
+Nursing Specialties
+RN
+NSG196
+
+Basic EKG With Lethal rhythms
+Basic EKG with Lethal Rhythms
+Nursing Specialties
+Nursing
+NSG150
+
+RN - Cardiovascular Progressive Care Unit (PCU)
+RN - Stepdown/Intermediate Care/Progressive Care (PCU) 
+Nursing Specialties
+RN
+NSG119
+
+RN - Neurologic Intensive Care Unit (ICU)
+RN - Neurologic Intensive Care Unit (ICU)
+Nursing Specialties
+RN
+NSG93
+
+RN - Cardiac Catheterization Laboratory
+RN - Cardiac Catheterization Laboratory
+Nursing Specialties
+RN
+NSG33
+
+LPN/LVN - Adult/General 
+LPN / LVN - Adult / General
+Nursing Specialties
+LPN/LVN
+NSG33
+
+LPN_LVN - Adult/General
+LPN / LVN - Adult / General
+Nursing Specialties
+LPN/LVN
+ALD101
+
+Echocardiography (ECG) Technologist
+Echocardiography Technologist
+Allied Health
+Allied Health
+ALD101
+
+Echocardiography Tech
+Echocardiography Technologist
+Allied Health
+Allied Health
+ALD101
+
+Echocardiography Technologist
+Echocardiography Technologist
+Allied Health
+Allied Health
+NSG94
+
+RN - Case Manager
+RN - Case Manager
+Nursing Specialties
+RN
+CNE11
+
+OSHA for Healthcare Personnel
+OSHA for Healthcare Personnel
+
+Nursing, Allied
+NSG47
+
+LPN/LVN - Skilled Nursing Facility
+LPN / LVN - Skilled Nursing Facility
+Nursing Specialties
+LPN/LVN
+NSG47
+
+LPN_LVN - Skilled Nursing Facility
+LPN / LVN - Skilled Nursing Facility
+Nursing Specialties
+LPN/LVN
+NSG28
+
+RN - Home Health
+RN - Home Health
+Nursing Specialties
+RN
+ALD22
+
+Occupational Therapist
+Occupational Therapist
+Allied Health
+Allied Health
+ALD15
+
+Medical Assistant
+Medical Assistant
+Allied Health
+Allied Health
+ALD67
+
+Respiratory Therapist â€“ General
+Respiratory Therapist – General
+Allied Health
+Allied Health
+Nurse Practitioner
+
+Nurse Practitioner
+Nurse Practitioner - Adult
+Nursing Specialties
+Nurse Practitioner
+Nurse Practitioner
+
+Nurse Practitioner (Adult)
+Nurse Practitioner - Adult
+Nursing Specialties
+Nurse Practitioner
+ALD46
+
+Physical Therapist (PT)
+Physical Therapist (PT)
+Allied Health
+Allied Health
+ALD66
+
+Catheterization Laboratory Technician
+Catheterization Laboratory Technologist
+
+Allied Health
+ALD66
+
+Catheterization Laboratory Technologist
+Catheterization Laboratory Technologist
+
+Allied Health
+NSG42 
+
+LPN/LVN - Medical Surgical
+LPN / LVN - Medical-Surgical
+Nursing Specialties
+LPN/LVN
+NSG42
+
+LPN_LVN - Medical-Surgical
+LPN / LVN - Medical-Surgical
+Nursing Specialties
+LPN/LVN
+NSG63
+
+RN - Oncology
+RN - Oncology
+Nursing Specialties
+RN
+NSG55
+
+RN - Medical - Surgical Oncology
+RN - Medical-Surgical - Oncology
+Nursing Specialties
+RN
+NSG55
+
+RN - Medical-Surgical - Oncology
+RN - Medical-Surgical - Oncology
+Nursing Specialties
+RN
+NSG142
+
+LPN/LVN - Clinic Outpatient Medication
+LPN / LVN - Clinic / Outpatient Medication
+Nursing Specialties
+LPN/LVN
+NSG32
+
+LPN/LVN - Clinic/Ambulatory
+LPN / LVN - Clinic / Ambulatory
+Nursing Specialties
+LPN/LVN
+NSG32
+
+LPN_LVN - Clinic_Ambulatory
+LPN / LVN - Clinic / Ambulatory
+Nursing Specialties
+LPN/LVN
+MOD66
+
+Sexual Harassment Prevention Training - New York
+1-Hour Sexual Harassment Prevention Training - New York
+
+Nursing, Allied
+ALD37
+
+Certified Surgical Technologist First Assist
+Certified Surgical Technologist First Assistant
+Allied Health
+Allied Health
+ALD158
+
+RESPIRATORY THERAPIST - NICU
+Respiratory Therapist - Neonatal Intensive Care Unit (NICU)
+Allied Health
+Allied Health
+HIPAA for BAs
+
+HIPAA for Business Associates
+HIPAA/Data Privacy Act
+HIPAA General
+Nursing, Allied
